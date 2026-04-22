@@ -1,0 +1,220 @@
+# Schätzereigenschaften im Praxistest
+
+Fassen wir also zusammen, was diese Schätzereigenschaften der Winkelzählprobe und von festen Probekreisen für die Forstplanung bedeuten. Was folgt für die praktizierten Inventur und wie könnten die Verfahren in Zeiten von Digitalisierung und KI weiterentwickelt werden?
+
+## Beitrag der Inventurmethoden zur Forstplanung
+
+Der Blick in die Praxis bestätigt, dass
+
+- die **Stichprobeninventur** erwartungsgemäß **unverzerrte** Ergebnisse auf der Ebene von Forstbetrieben bzw. Forstämtern liefert und, dass
+- die **Präzision** der Variablen vom Messaufwand abhängt [@bockmann2016betriebsinventuren].
+
+Im Landeswald Niedersachsens wird beispielsweise zurzeit die dritte vollflächige Stichprobeninventur durchgeführt (bei den Niedersächsischen Landesforsten **Betriebsinventur** genannt). Thüringen schätzt die Datenverlässlichkeit der Stichprobeninventurdaten so hoch ein, dass sie in die Forsteinrichtung integriert werden.
+
+Und auch die **Bundeswaldinventur** liefert seit 1987
+
+- **unverzerrte Ergebnisse**.
+
+Wobei zu dem Zusammenhang zwischen Messaufwand und Präzision keine praktischen Schlüsse gezogen werden können, da nur der Zählfaktor 4 angewendet wird.
+
+*Die praktischen Erfahrungen bestätigen also, dass die beiden konsistenten Schätzer tatsächlich zu unverzerrten Schätzungen führen.*
+
+*Wodurch ist also die in der Literatur beschriebene deutliche [@bockmann_130_2022] Vorratsunterschätzung bei der Forsteinrichtung begründet?*
+
+::: {style="margin-left: -50px;"}
+```{r}
+#| echo: false
+#| out-width: "100%"
+#| fig-height: 4.7
+#| fig-width: 3.8
+#| warning: false
+#| message: false
+
+library(plotly)
+
+set.seed(42)
+
+generate_base_points <- function(n, seed_offset) {
+  set.seed(42 + seed_offset)
+  list(
+    x = rnorm(n, mean = 0, sd = 1),
+    y = rnorm(n, mean = 0, sd = 1)
+  )
+}
+
+scales <- seq(4, 0.25, length.out = 5)
+
+groups <- list(
+  BWI = list(color = "rgb(248, 118, 109)", symbol = "circle",  seed_offset = 0,   x_offset = 0, y_offset = 0),
+  BI  = list(color = "rgb(0, 186, 56)",    symbol = "square",  seed_offset = 100, x_offset = 0, y_offset = 0),
+  B   = list(color = "rgb(97, 156, 255)",  symbol = "diamond", seed_offset = 200, x_offset = 0, y_offset = -2.5)
+)
+
+base_points <- lapply(groups, function(grp) {
+  generate_base_points(10, grp$seed_offset)
+})
+
+p <- plot_ly()
+
+trace_index <- 0
+trace_info <- list()
+
+for (g in names(groups)) {
+  grp <- groups[[g]]
+  base <- base_points[[g]]
+  for (s in 1:5) {
+    scaled_x <- base$x * scales[s] + grp$x_offset
+    scaled_y <- base$y * scales[s] + grp$y_offset
+    p <- p %>%
+      add_markers(
+        x = scaled_x,
+        y = scaled_y,
+        marker = list(
+          size = 8,
+          color = grp$color,
+          symbol = grp$symbol,
+          opacity = 0.8
+        ),
+        visible = (s == 5),
+        name = g,
+        legendgroup = g,
+        showlegend = (s == 5),
+        hoverinfo = "skip"
+      )
+    trace_index <- trace_index + 1
+    trace_info[[trace_index]] <- list(group = g, step = s)
+  }
+}
+
+n_traces <- length(trace_info)
+
+slider_steps <- lapply(1:5, function(s) {
+  vis <- vector("list", n_traces)
+  show_leg <- vector("list", n_traces)
+  
+  seen_groups <- c()
+  for (i in 1:n_traces) {
+    is_active_step <- (trace_info[[i]]$step == s)
+    vis[[i]] <- is_active_step
+    
+    g <- trace_info[[i]]$group
+    if (is_active_step && !(g %in% seen_groups)) {
+      show_leg[[i]] <- TRUE
+      seen_groups <- c(seen_groups, g)
+    } else {
+      show_leg[[i]] <- FALSE
+    }
+  }
+  
+  list(
+    method = "restyle",
+    args = list(
+      list(
+        visible = vis,
+        showlegend = show_leg
+      )
+    ),
+    label = ""
+  )
+})
+
+p <- p %>%
+  layout(
+    xaxis = list(
+      showline = FALSE, showgrid = FALSE,
+      zeroline = FALSE,
+      showticklabels = FALSE,
+      title = "", range = c(-5, 5), fixedrange = TRUE,
+      domain = c(0, 1)
+    ),
+    yaxis = list(
+      showline = FALSE, showgrid = FALSE,
+      zeroline = FALSE,
+      showticklabels = FALSE,
+      title = "", range = c(-5, 5), fixedrange = TRUE,
+      domain = c(0.25, 1.0)  # plot area in upper portion, leave bottom for slider
+    ),
+    plot_bgcolor = "white",
+    paper_bgcolor = "white",
+    margin = list(l = 80, b = 10, t = 30, r = 20, pad = 0),
+    shapes = list(
+      list(
+        type = "line",
+        x0 = -5, x1 = 5,
+        y0 = 0, y1 = 0,
+        xref = "x", yref = "y",
+        line = list(color = "black", width = 2)
+      ),
+      list(
+        type = "line",
+        x0 = 0, x1 = 0,
+        y0 = -5, y1 = 5,
+        xref = "x", yref = "y",
+        line = list(color = "black", width = 2)
+      )
+    ),
+    legend = list(
+      x = 0.5,
+      y = 1.0,
+      xanchor = "center",
+      yanchor = "top",
+      orientation = "h",
+      font = list(size = 14),
+      bgcolor = "white",
+      bordercolor = "#cccccc",
+      borderwidth = 1,
+      tracegroupgap = 20
+    ),
+    sliders = list(
+      list(
+        active = 4,
+        currentvalue = list(
+          prefix = "Messaufwand: ",
+          visible = TRUE,
+          xanchor = "center",
+          font = list(size = 14)
+        ),
+        pad = list(t = 40, b = 0),
+        x = 0.05,
+        y = 0.2,           # slider in lower portion of canvas
+        yanchor = "top",
+        len = 0.9,
+        steps = slider_steps,
+        ticklen = 0,
+        tickcolor = "white",
+        tickwidth = 0,
+        minorticklen = 0,
+        bgcolor = "#f0f0f0",
+        bordercolor = "#cccccc",
+        borderwidth = 1
+      )
+    ),
+    annotations = list(
+      list(
+        x = 0.5, y = 0.12,
+        xref = "paper", yref = "paper",
+        text = "<b>Bestandesgrundfläche (m²/ha)</b>",
+        showarrow = FALSE,
+        font = list(size = 18)
+      ),
+      list(
+        x = -0.15, y = 0.62,
+        xref = "paper", yref = "paper",
+        text = "<b>Stehender Vorrat (m³/ha)</b>",
+        showarrow = FALSE,
+        font = list(size = 18),
+        textangle = -90
+      )
+    )
+  ) %>%
+  config(
+    displayModeBar = FALSE,
+    responsive = TRUE
+  )
+
+p
+
+```
+:::
+
+in den meisten Bundesländern, z. B. Hessen und Niedersachsen, wird die **Bestandesgrundfläche** beim **Bestandesbegang** über die Winkelzählprobe geschätzt. Diese ist folglich potenziell unverzerrt. Da die Auswahl der Stichprobenpunkte jedoch dem Einrichtenden obliegt, ist eine **Verzerrung nicht ausgeschlossen**. Gravierender ist jedoch die **Verzerrung bei der Vorratsschätzung**. Diese ist größtenteils auf die Anwendung unterschätzender (verzerrende) Ertragstafeln zurückzuführen [@vongadow2005forsteinrichtung, p.43-44]. Unverzerrte Vorratsschätzungen sind mit der Winkelzählprobe zwar grundsätzlich möglich @horvitz1952generalization[p. 247], wären im Rahmen des Bestandesbegangs jedoch unverhältnismäßig aufwendig.

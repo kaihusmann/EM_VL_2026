@@ -1,0 +1,172 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Waldinventur und forstliche Planung",
+    "section": "",
+    "text": "Vorwort\nDieses veranstaltungsbegleitende Material führt Sie durch die heutige Veranstaltung. Es bietet Informationen zu den relevantesten Inventurverfahren in der Forstplanung,",
+    "crumbs": [
+      "Vorwort"
+    ]
+  },
+  {
+    "objectID": "index.html#wissenswertes-zur-orientierung",
+    "href": "index.html#wissenswertes-zur-orientierung",
+    "title": "Waldinventur und forstliche Planung",
+    "section": "Wissenswertes zur Orientierung",
+    "text": "Wissenswertes zur Orientierung\n\n\n\n\n\n\nVorsichtWichtige Wegmarken,\n\n\n\nwie Aufgaben oder andere interaktive Einheiten, erkennen Sie an der gelben Pylone.\n\n\n\n\n\n\n\n\nTippTipps oder Verweise,\n\n\n\nzum Beispiel auf andere Materialien, Lehrveranstaltungen oder Literatur, werden mit der grünen Glühbirne gekennzeichnet.\n\n\n\n\n\n\n\n\nWarnungDas rote Ausrufezeichen signalisiert Stopp! Denken Sie zunächst selbst über die Antwort nach, bevor Sie den Inhalt durch Tippen öffnen.\n\n\n\n\n\nSo wird Ihnen beim Lesen nichts vorweggenommen.",
+    "crumbs": [
+      "Vorwort"
+    ]
+  },
+  {
+    "objectID": "index.html#qualifikationsziele-und-lehrkontext",
+    "href": "index.html#qualifikationsziele-und-lehrkontext",
+    "title": "Waldinventur und forstliche Planung",
+    "section": "Qualifikationsziele und Lehrkontext",
+    "text": "Qualifikationsziele und Lehrkontext\nQualifikationsziele der Probelehrveranstaltung sind es,\n\ndie wichtigsten Forstplanungsverfahren vorzustellen, in denen Winkelzählproben und feste Probekreise aktuell angewendet werden,\neinen Ausblick auf Synergiepotenziale zwischen diesen Verfahren zu geben und\neinzuschätzen, wie sie sich zukünftig durch künstliche Intelligenz entwickeln könnten oder wo der Einsatz künstlicher Intelligenz bereits geplant ist.",
+    "crumbs": [
+      "Vorwort"
+    ]
+  },
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "1  Forstplanung",
+    "section": "",
+    "text": "1.1 Definitionen\nDie Waldbewirtschaftung – sei es zur Holzgewinnung, zum Schutz der Artenvielfalt oder für andere Ziele – erfordert Entscheidungen, die sowohl auf unserem Wissen über die Welt als auch auf menschlichen Werten beruhen (Davis u. a. 2001).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Forstplanung</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#definitionen",
+    "href": "intro.html#definitionen",
+    "title": "1  Forstplanung",
+    "section": "",
+    "text": "Die Zielsetzung (welche Variable beschreibt das Ziel?) und das Entscheidungsfeld (welche Variablen wirken auf das Ziel?) eines Planungssystems, sind subjektiv. Zielsetzungen folgen menschlichen Vorstellungen und Normen, sind also normativ. Die Erstellung des Planungssystems basiert auf (subjektivem) Fachwissen (Bitz 2005, p. 6). Sowohl bei den Ziel- als auch bei den Entscheidungsvariablen wird zwischen Zustands- und Entwicklungsvariablen unterschieden (Gadow 2005, p. 25-26, p. 119-120).\nInnerhalb dieses Planungssystems sollte die Quantifizierung der entscheidungsrelevanten Variablen jedoch objektiv (unverzerrt) und hinreichend präzise (genau genug) sein. Inventuren sind die Grundlage der Forstplanung (Gadow 2005, p. 25 - 26). Modelle können unterstützen, jedoch keinesfalls Handlungen vorgeben.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Forstplanung</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#arbeitshypothese",
+    "href": "intro.html#arbeitshypothese",
+    "title": "1  Forstplanung",
+    "section": "1.2 Arbeitshypothese",
+    "text": "1.2 Arbeitshypothese\nWinkelzählproben und feste Probekreise werden auch in 20 Jahren noch unverzichtbar für die Forstplanung sein.\n\n\n\n\n\n\nVorsichtWie stehen Sie dazu?\n\n\n\nBitte Wählen Sie aus, ob Sie der Hypothese jetzt, also zu Beginn der Veranstaltung, zustimmen. Nach der Veranstaltung lassen Sie bitte unbeantwortet. Wir kommen später darauf zurück.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Forstplanung</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#anforderungen-an-eine-moderne-forstplanung",
+    "href": "intro.html#anforderungen-an-eine-moderne-forstplanung",
+    "title": "1  Forstplanung",
+    "section": "1.3 Anforderungen an eine moderne Forstplanung",
+    "text": "1.3 Anforderungen an eine moderne Forstplanung\nPlanungssysteme sind in sich geschlossene Systeme aus Ziel- und Entscheidungsvariablen, die für eine fundierte (gerade noch) ausreichend sind (Verhältnismäßigkeitsgrundsatz oder auch Grundsatz der Parsimonie). Laut Kangas, Kangas, und Kurttila (2008, p. 3-4) benötigen forstliche Planungssysteme aufgrund ihrer Komplexität und ihrer langfristigen Auswirkungen zwingend eine konsistente quantitative Basis, die sich abhängig von Ihrer räumlichen und zeitlichen Auflösung jedoch stark unterscheidet. Aufgrund steigender Risiken und Unsicherheiten in der Waldbewirtschaftung steigen die Anforderungen an die Präzision forstbetrieblich relevanter Variablen, wie Holzvorrat und Sortimentierung, um auch in Kalamitätssituationen möglichst geordnet und zeitnah Entscheiden zu können (Paul und Spannlang 2019). Forstbetriebe treffen Entscheidungen nicht ausschließlich aus betrieblichen, sondern auch aus gesellschaftlichen und naturschutzfachlichen Gesichtspunkten. Insbesondere öffentliche Forstbetriebe haben den Auftrag zwischen Zielkonflikten zu balancieren Gadow (2005).\n\nAntworten",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Forstplanung</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#inventuren-als-datengrundlage-für-die-forstplanung",
+    "href": "intro.html#inventuren-als-datengrundlage-für-die-forstplanung",
+    "title": "1  Forstplanung",
+    "section": "1.4 Inventuren als Datengrundlage für die Forstplanung",
+    "text": "1.4 Inventuren als Datengrundlage für die Forstplanung\nIn Deutschland existieren forstliche Inventuren in unterschiedlichen räumlichen und zeitlichen Auflösungen, wobei nicht alle primär für planerische Zwecke im engeren forstbetrieblichen Sinne konzipiert sind, sondern zum Beispiel Zahlen für politische Entscheidungen liefern sollen, als Informationsquelle für die Holzwirtschaft oder für interessierte Bürgerinnen und Bürger dienen.\n\n\n\n\n\n\nWarnungWelche Inventuren kennen Sie bereits und was sind deren eigentliche Ziele? An welche Akteurinnen und Akteure richten sich die Inventuren primär? Gesucht sind die drei in Bezug auf die Forstplanung relevantesten Inventuren.\n\n\n\n\n\n\nBundeswaldinventur (BWI)\nDie BWI schätzt ca. 150 Zustandsvariablen und seit der ersten Wiederholungsaufnahme (2002) auch Entwicklungsvariablen im 10-jährigen Turnus über ganz Deutschland. Die BWI ist eine sehr breit angelegte Inventur, die sich an viele Akteurinnen und Akteure richtet.\ntbd\n\n\nBetriebsinventur (BI)\nAuch Stichprobeninventur oder Kontrollstichprobe genannt. tbd\n\n\nBestandesbegang (B)\ntbd\n\n\nDes Weiteren gibt es\nin Deutschland u. a. noch die Waldzustandserhebung, die Bodenzustandserhebung und die Kohlenstoffinventur sowie spezialisierte Inventuren, wie die Standortskartierung (siehe FPM 4), Verbissinventuren, Vollzugsinventuren, Verjüngungsinventuren oder wissenschaftliche Inventuren.\n\n\n\n\nAuch wenn sich die Inventuren teils nicht primär an Forstbetriebe richten, können sie implizit, z. B. durch Broschüren, Artikel oder Ergebnisdatenbanken, und auch explizit durch Datenweitergabe für betriebliche Entscheidungen verwendet werden. Der zeitliche und räumliche Planungshorizont … Kangas … Ziele …\n\n\n\n\n\n\nWarnungIn welchen räumlichen und zeitlichen Auflösungen werden die drei relevantesten Inventuren üblicherweise in der Forstplanug eingesetzt?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Forstplanung</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#inventurmethoden",
+    "href": "intro.html#inventurmethoden",
+    "title": "1  Forstplanung",
+    "section": "1.5 Inventurmethoden",
+    "text": "1.5 Inventurmethoden\nIn seinem Lehrbuch stellt Gadow (2005, 17, 26) fest, dass die Forstplanung sich auf Veränderungen einstellen muss, da der Informationsbedarf steigt und über rein forstbetriebliche Fragestellungen hinausgeht. Dabei gilt das Prinzip der Multiquellennutzung, welches besagt, dass aus Gründen der Kostenersparnis bereits vorhandene Daten bei der Inventurplanung berücksichtigt werden sollen.\n\n\n\n\n\n\nTippLeseempfehlung Gadow (2005)\n\n\n\n\n\nDas Lehrbuch der Vorlesung „Forsteinrichtung” ist einerseits aus historischer Sicht interessant, da es das Zusammenspiel der unterschiedlichen Inventuren für unterschiedliche Ebenen der Forstplanung zu der Zeit ausführlich beschreibt. Es leitet verständlich her, welche Inventurverfahren für betriebsinterne und -externe Variablen sinnvoll sind und wo zu der Zeit und in der Zukunft Synergiepotenziale dieser teils neuen Inventuren liegen könnten.\nAndererseits sind die Überlegungen des Buchs auch heute noch unmittelbar aktuell, da die Inventuren sowohl theoretisch (Statistik, methodischer Inventuraufbau usw.) als auch praktisch (Umsetzung, Messverfahren, usw.) sehr verständlich erläutert werden. Diese theoretischen und praktischen Kenntnisse bilden die Grundlage für moderne, integrierte Inventuren, wenn z.B. terrestrische Daten mit terrestrischen Daten einer weiteren Inventur oder anderen Daten, wie Satellitendaten, Laserscanningdaten oder Befliegungsdaten verbunden werden sollen.\n\n\n\nUm die Frage zu beantworten, wie die Synergiepotenziale dieser beiden Inventurverfahren ausgeschöpft werden können, lohnt sich ein Blick auf die Praxis. Im Rahmen einer laufenden Masterarbeit Prinz (2026) haben etwa die Hälfte der 96 Forsteinrichtungs-Beauftragten aus den Landes- und größten Privatbetrieben angegeben, dass Synergiepotenziale zwischen dem Bestandesbegang und der häufig parallel durchgeführten Betriebsinventur”eher nicht” oder “überhaupt nicht” der Meinung sind, dass die Synergiepotenziale ausgeschöpft werden.\n\n\n\n\n\n\nAbbildung 1.1: Umfrageergebnisse (n = 96) zu Synergiepotenzialen der aktuellen Inventurverfahren der öffentlichen Forstbetriebe und der größten Privatwaldbetriebe von Prinz (2026).\n\n\n\nCa. 40 % der Expertinnen und Experten der Ansicht, dass die klassische Forsteinrichtung mit dem Bestandesbegang als Inventurverfahren die heutigen Ansprüche an ein Betriebswerk nicht erfüllt.\n\n\n\n\n\n\nAbbildung 1.2: Umfrageergebnisse (n = 96) zu Synergiepotenzialen der aktuellen Inventurverfahren der öffentlichen Forstbetriebe und der größten Privatwaldbetriebe von Prinz (2026).\n\n\n\nEs scheint also, als\n\nseien würden die Praxisanforderungen an die Forstplanung von der Forsteinrichtung zu großen Teilen nicht erfüllt werden.\nGleichwohl werden vorhandene, hochqualitative Daten nicht vollständig in Wert gesetzt, da die Synergiepotenziale der relevantesten verfügbaren Inventurverfahren Bestandesbegang und Stichprobeninventur (tbd. Begriffe harmonisieren) nur selten ausgenutzt werden.\n\nModerne Methoden der Statistik (Data Science) sowie Methoden der künstlichen Intelligenz bieten große Potenziale das Datenportfolio weiter zu ergänzen, z. B. durch\n\nFernerkundungs- oder\nLaserscanningdaten.\n\nAber woran liegt es, dass die Potenziale der vorhandenen Datenquelle nicht voll ausgeschöpft werden?\nEs kann davon ausgegangen werden, dass Digitalisierung in der Forstplanung kein großes Hemmnis darstellt. Die Rechenkapazitäten und die Datenkompatibiltät sind für die Datenintegration für forstplanerische Fragestellungen ausreichend Paul und Spannlang (2019).\nDer Blick auf die Inventurstatistik des Bestandesbegangs und der Stichprobeninventur offenbart Kompatibilitäten für Synergiepotenziale und Schwierigkeiten.\n\n\n\n\nBitz, Michael. 2005. Vahlens Kompendium der Betriebswirtschaftslehre. Bd. 2. Vahlen.\n\n\nDavis, Lawrence S., K. Norman Johnson, Pete Bettinger, und Theodore E. Howard. 2001. Forest Management: To Sustain Ecological, Economic, and Social Values. 4. Aufl. New York: McGraw-Hill Higher Education.\n\n\nGadow, Klaus von. 2005. Forsteinrichtung - Analyse und Entwurf der Waldentwicklung. Göttingen: Universitätsverlag Göttingen. https://doi.org/10.17875/gup2005-248.\n\n\nKangas, Annika, Jyrki Kangas, und Mikko Kurttila. 2008. Decision support for forest management. Springer.\n\n\nPaul, Carola, und Robert Spannlang. 2019. „Forst: Einrichten auf bewegte Zeiten“. Forstzeitung - Alles rund um Forst und Technik, Oktober. https://www.forstzeitung.at/content/holz/forstzeitung/de/persoenlichkeiten/interviews-aktuell/2019-10/forst--einrichten-auf-bewegte-zeiten.html.\n\n\nPrinz, Jakob. 2026. Konzeptionelle Überlegungen zur Nutzung von Synergiepotenzialen zwischen periodischer Bestandesinventur (Bestandesbegang) und Betriebsinventur. Göttingen: Masterarbeit an der Universität Göttingen (betreut von Kai Husmann und Lutz Fehrmann).\n\n\nSpellmann, Hermann. 2010. „Nachhaltige Waldbewirtschaftung auf ükologischen Grundlagen“. In Waldeigentum: Dimensionen und Perspektiven, 99–116. Springer.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Forstplanung</span>"
+    ]
+  },
+  {
+    "objectID": "stat.html",
+    "href": "stat.html",
+    "title": "2  Statistik",
+    "section": "",
+    "text": "2.1 Inventurstatistik\nDamit verlassen wir die subjektive, normative Ebene der Zielsetzung einer Forstplanung und widmen uns der objektiven Schätzung der Bestandesgrundfläche \\(G\\) [m\\(^2\\)/ha] und stehender Holzvorrat \\(V\\) [m\\(^3\\)] als zwei der relevantesten Variablen für die mittelfristige Forstplanung.\nBevor die Synergien zwischen den beiden den wichtigsten Schätzmethoden für die Forstplanung aufgedeckt werden können, werden diese zunächst einzeln vorgestellt.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Statistik</span>"
+    ]
+  },
+  {
+    "objectID": "stat.html#inventurstatistik",
+    "href": "stat.html#inventurstatistik",
+    "title": "2  Statistik",
+    "section": "",
+    "text": "VorsichtExpertenteamphase, Bearbeitungszeit: 10 Minuten.\n\n\n\nBitte finden Sie sich zu drei etwa gleichgroßen Teams zusammen. Nach der Teamfindung öffnen Sie bitte das Bearbeitungsfeld Ihres Teams.\n\n\n\n\n\n\n\n\nTippTeam Konsistenter Schätzer\n\n\n\n\n\nIn der Veröffentlichung von Horvitz und Thompson (1952) werden viele Grundlagen für die forstliche Stichprobeninventur gelegt und zusammengefasst. Deswegen werden forstliche Inventur-Hochrechnungsformeln (Schätzern) auch oft Horvitz-Thompson-Schätzer genannt. In der modernen Schreibweise von Gregoire und Valentine (2008, 255), lautet dieser generalisierte Schätzer für stratifizierte Stichproben\n\\[\n\\begin{equation}\n\\hat{\\tau}=\\frac{1}{m} \\sum_{s=1}^{m}  \\sum_{\\mathcal{U}_k \\in {\\mathbb{P}}_s} \\frac{y_k}{b_k}\n\\end{equation}\n\\] Verwenden Sie die Auszüge aus der Originalveröffentlichung von Horvitz und Thompson (1952), (https://www.stat.cmu.edu/~brian/905-2008/papers/Horvitz-Thompson-1952-jasa.pdf) um zu vervollständigen. Der Horvitz-Thompson-Schätzer enthält folgende Elemente:\n\n\\(\\hat{\\tau}\\) ist die Schätzung für die gewünschte Variable (in der entsprechenden Einheit der Variablen)\n\\(m\\) ist die Anzahl der Stichproben in der Flächeneinheit\n\\(\\mathcal{U}_k \\in {\\mathbb{P}}_s\\) ist die Menge der erhobenen Bäume in Stichprobe \\(s\\)\n\\(k\\) ist der Index für die Stichprobenpunkteder Index für die Bäumedie Proportionalitätskonstante\n\\(y_k\\) ist die Erhebungswahrscheinlichkeitdie Messung der Zielvariablen des Baums kdes Stichprobenpunkts kfür die Regionalisierung\n\\(b_k\\) ist die Erhebungswahrscheinlichkeitdie Messung der Zielvariablen des Baum kdes Stichprobenpunktes kder Konstanten k\n\nWas zeichnet einen konsistenten Schätzer also aus? Überlegen Sie in Ihrem Team, welche Eigenschaften dieser von Horwitz und Thompson vorgestellte generelle Schätzer hat.\nDer Horvitz-Thompson-Schätzer ist konsistent. Das heißt er ist grundsätzlich geeignet, den Wahren Wert von kontinuierlichen Variablen in einer Grundgesamtheit Verzerrungsfrei (unbiased)genau (unbiased)effizient zu schätzen, sofern von den Bäumen der Grundgesamtheitder Stichprobe die Koordinaten bekanntdie Zielvariable und die Erhebungswahrscheinlichkeit bekanntdie Erhebungswahrscheinlichkeiten gleich sind und die Auswahl der Stichprobenpunkte zufällig oder systematischsystematischzufälligan repräsentativen Stellen erfolgt.\nHorvitz-Thompson liefern auch einen generellen Schätzer für die Schätzung der Varianz. Er lautet\n\\[\n\\hat{v}=\\frac{1}{m(m-1)} \\sum_{s=1}^{m} (\\hat{\\tau}_{s} - \\hat{\\tau})^2\n\\]\nWobei \\(\\hat{\\tau}_s\\) die Schätzung auf der Stichprobenpunktebene ist. Aus dem Varianzschätzer folgt, dass bei einen konsistenten Schätzer die Varianzschätzung nicht möglich ist.die Präzision mit der Anzahl der Inventurpunkte m zunimmtm Stichprobenpunkte hinreichend genau sind.\n\n\n\n\n\n\n\n\n\nTippTeam Winkelzählprobe\n\n\n\n\n\nDie Winkelzählprobe nach Bitterlich (1948) ist laut Horvitz und Thompson (1952, p. 247) ein ausgeklügeltes Stichprobenverfahren für präzise und schnelle Schätzungen der wichtigsten Information in Waldbeständen, bei dem automatisch zwischen Präzision und Messaufwand abgewogen wird. Bei der Winkelzählprobe verfügt jeder Baum \\(k\\) über eine Einschlussfläche, die von seinem BHD \\(d_k\\) und dem Zählfaktor \\(\\alpha\\) abhängt, als\n\\[\nR_k=\\alpha\\frac{d_k}{2}\n\\] Wird der Stichprobenpunkt von dieser Fläche umschlossen, so wird dieser Baum Teil der Stichprobe. In der Praxis wird durch optische Messgeräte (Spiegelrelaskop, Winkelprisma etc.) festgelegt, ob die umschließende Fläche eines Baums bis zu der Messpunkt reicht. Es folgt, dass jeder Baum der Stichprobe eine Erhebungswahrscheinlichkeit hat.keine Erhebungswahrscheinlichkeit hat.nur sehr starke Bäume erhoben werden.\nEs folgt, dass bei der Winkelzählprobe ist, dass die Grundfläche die umschließende Fläche definiert gleichzeitig auch eine Zielvariable ist.\n\n\n\n\n\n\n\n\n\nTippTeam Fester Probekreis\n\n\n\n\n\nIn festen Probekreisen wird eine kreisförmige Fläche um den Stichprobenmittelpunkt festgelegt. Innerhalb dieser Fläche werden alle Bäume erhoben. Daraus folgt, dass alle Bäume der Stichprobe die selbenkeineunterschiedliche Erhebungswahrscheinlichkeiten haben.\n\n\n\n\n\n\n\n\n\nVorsichtStammteamphase, Bearbeitungszeit: 10 Minuten.\n\n\n\nBitte finden Sie sich zu drei neuen, wieder etwa gleichgroßen Teams zusammen. Achten Sie darauf, dass mindestens ein*e Expert*in je Thema in jedem neu entstandenen Stammteam vertreten ist. Jedes Stammteam bearbeitet bitte den folgenden Block:\n\n\n\n\n\n\n\n\nTippKonsistenz der Schätzer\n\n\n\n\n\nBitte diskutieren Sie im Stammteam.\n\n Ja, der Schätzer für feste Probekreise ist ein konsistenter Schätzer für die Bestandesgrundfläche, weil die Nein, der Schätzer für feste Probekreise ist kein konsistenter Schätzer für die Bestandesgrundfläche, weil die\n\n\nErhebungswahrscheinlichkeit jedes Baumes bekannt istjedes Baumes gleich istjedes Baumes unbekannt ist und weil\ndie Kreisfläche als Zielvariable auf Einzelbaumebene jedes Baumes bekannt istjedes Baumes gleich istjedes Baumes unbekannt ist\n\n\n Ja, der Schätzer für feste Probekreise ist ein konsistenter Schätzer für den stehenden Vorrat, weil die Nein, der Schätzer für feste Probekreise ist kein konsistenter Schätzer für den stehenden Vorrat, weil die\n\n\nErhebungswahrscheinlichkeit jedes Baumes bekannt istjedes Baumes gleich istjedes Baumes unbekannt ist und weil die\nKreisfläche als Zielvariable auf Einzelbaumebene jedes Baumes bekannt istjedes Baumes gleich istjedes Baumes unbekannt ist.\n\n\n Ja, der Schätzer für die Winkelzählprobe ist ein konsistenter Schätzer für die Bestandesgrundfläche, weil die Nein, der Schätzer für die Winkelzählprobe ist kein konsistenter Schätzer für die Bestandesgrundfläche, weil die\n\n\nErhebungswahrscheinlichkeit jedes Baumes bekannt istjedes Baumes gleich istjedes Baumes unbekannt ist und weil\ndie Kreisfläche als Zielvariable auf Einzelbaumebene jedes Baumes bekannt istjedes Baumes gleich istjedes Baumes unbekannt ist\n\n\n Ja, der Schätzer für die Winkelzählprobe ist ein konsistenter Schätzer für den stehenden Vorrat, weil die Nein, der Schätzer für die Winkelzählprobe ist kein konsistenter Schätzer für den stehenden Vorrat, weil die\n\n\nErhebungswahrscheinlichkeit jedes Baumes bekannt istjedes Baumes gleich istjedes Baumes unbekannt ist und weil die\nKreisfläche als Zielvariable auf Einzelbaumebene jedes Baumes bekannt istjedes Baumes gleich istjedes Baumes unbekannt ist.\n\n\n\n\n\n\n\n\nGregoire, Timothy G., und Harry T. Valentine. 2008. Sampling Strategies for Natural Resources and the Environment. Applied Environmental Statistics. Boca Raton, Fla. [u.a.]: Chapman & Hall, CRC.\n\n\nHorvitz, Daniel G, und Donovan J Thompson. 1952. „A generalization of sampling without replacement from a finite universe“. Journal of the American statistical Association 47 (260): 663–85.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Statistik</span>"
+    ]
+  },
+  {
+    "objectID": "bias.html",
+    "href": "bias.html",
+    "title": "3  Schätzereigenschaften im Praxistest",
+    "section": "",
+    "text": "3.1 Beitrag der Inventurmethoden zur Forstplanung\nFassen wir also zusammen, was diese Schätzereigenschaften der Winkelzählprobe und von festen Probekreisen für die Forstplanung bedeuten. Was folgt für die praktizierten Inventur und wie könnten die Verfahren in Zeiten von Digitalisierung und KI weiterentwickelt werden?\nDer Blick in die Praxis bestätigt, dass\nIm Landeswald Niedersachsens wird beispielsweise zurzeit die dritte vollflächige Stichprobeninventur durchgeführt (bei den Niedersächsischen Landesforsten Betriebsinventur genannt). Thüringen schätzt die Datenverlässlichkeit der Stichprobeninventurdaten so hoch ein, dass sie in die Forsteinrichtung integriert werden.\nUnd auch die Bundeswaldinventur liefert seit 1987\nWobei zu dem Zusammenhang zwischen Messaufwand und Präzision keine praktischen Schlüsse gezogen werden können, da nur der Zählfaktor 4 angewendet wird.\nDie praktischen Erfahrungen bestätigen also, dass die beiden konsistenten Schätzer tatsächlich zu unverzerrten Schätzungen führen.\nWodurch ist also die in der Literatur beschriebene deutliche (Böckmann u. a. 2022) Vorratsunterschätzung bei der Forsteinrichtung begründet?\nin den meisten Bundesländern, z. B. Hessen und Niedersachsen, wird die Bestandesgrundfläche beim Bestandesbegang über die Winkelzählprobe geschätzt. Diese ist folglich potenziell unverzerrt. Da die Auswahl der Stichprobenpunkte jedoch dem Einrichtenden obliegt, ist eine Verzerrung nicht ausgeschlossen. Gravierender ist jedoch die Verzerrung bei der Vorratsschätzung. Diese ist größtenteils auf die Anwendung unterschätzender (verzerrende) Ertragstafeln zurückzuführen (Gadow 2005, p.43–44). Unverzerrte Vorratsschätzungen sind mit der Winkelzählprobe zwar grundsätzlich möglich Horvitz und Thompson (1952, p. 247), wären im Rahmen des Bestandesbegangs jedoch unverhältnismäßig aufwendig.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Schätzereigenschaften im Praxistest</span>"
+    ]
+  },
+  {
+    "objectID": "bias.html#beitrag-der-inventurmethoden-zur-forstplanung",
+    "href": "bias.html#beitrag-der-inventurmethoden-zur-forstplanung",
+    "title": "3  Schätzereigenschaften im Praxistest",
+    "section": "",
+    "text": "die Stichprobeninventur erwartungsgemäß unverzerrte Ergebnisse auf der Ebene von Forstbetrieben bzw. Forstämtern liefert und, dass\ndie Präzision der Variablen vom Messaufwand abhängt (Böckmann 2016).\n\n\n\n\nunverzerrte Ergebnisse.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBöckmann, Thomas. 2016. „Warum sind Betriebsinventuren für die forstliche Praxis wichtig“. Forstarchiv 87: 31–37.\n\n\nBöckmann, Thomas, Gerd-Carsten Höher, Carolin Kemper, und Henning Schmidtke. 2022. 130 Jahre „Waldbau auf natürlicher Grundlage“ in Erdmannshausen. Bd. 63. Aus dem Walde. Braunschweig: Niedersächsische Landesforsten. https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/boeckmann_2022_130_jahre_waldbau_auf_natuerlicher_grundlage_in_e-5QQISGAW.pdf.\n\n\nGadow, Klaus von. 2005. Forsteinrichtung - Analyse und Entwurf der Waldentwicklung. Göttingen: Universitätsverlag Göttingen. https://doi.org/10.17875/gup2005-248.\n\n\nHorvitz, Daniel G, und Donovan J Thompson. 1952. „A generalization of sampling without replacement from a finite universe“. Journal of the American statistical Association 47 (260): 663–85.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Schätzereigenschaften im Praxistest</span>"
+    ]
+  },
+  {
+    "objectID": "methods.html",
+    "href": "methods.html",
+    "title": "4  Moderne Methoden als Alternative zur Ertragstafel",
+    "section": "",
+    "text": "Welche Möglichkeiten bestehen, diese bekannte Verzerrung zu verhindern?\nund\nMüssen wir diese Verzerrung eigentlich überhaupt verhindern?\nDiese Fragen beschäftigen Wissenschaft und Praxis. Nach einer Richtlinie des Bundesminiusteriums der Finanzen von 2017 können die steuerlichen Nutzungssätze eines Forstbetriebes auch über Stichprobenverfahen geschätzt werden. Eine valide, durchaus forstliche relevante (Fehrmann u. a. 2020), Möglichkeit ist es also\n\nauf kleinflächige Schätzungen für die forstliche Planung auf der Bestandesebene zu verzichten.\n\nDa hierdurch der Bestandesbegang entfällt, ist die Variante ökonomisch attraktiv. Eine grundsätzliche weitere Möglichkeit ist es, fehlende bzw. nicht-erhobene Daten auf der Bestandesebene modellgestützt zu ergänzen (Staupendahl u. a. 2020). Auch in diesem Zusammenhang spricht man von konsistenten Modellen, wenn diese Modelle grundsätzlich in der Lage sind, den wahren Wert zu schätzen (Gadow 2005).\nNeben konsistenten Schätzern gibt es auch konsistente statistische Methoden und KI Methoden. Die einfachste konsistente Schätzung sind\n\naktualisierte Ertragstafeln, wie z. B. die DynET der NW-FVA.\n\nDiese sind zwar konsistent, jedoch trotzdem sehr idealtypisch, sodass sie deultich unter- oder überbestocke Bestände sowie Mischbestände schlechter widerspiegelt als durchschnittliche Bestände.\n\nFortgeschrittene Statistische Methoden, wie z. B.\n\nkleinräumige Extrapolation oder\nmodellassistierte Kleingebietsschätzungen (Steinmann u. a. 2013) sowie\n\nMethoden der künstlichen Intelligenz\n\nbieten Potenziale, die Umliegenden Inventurdaten zur konsistenten Schätzung von Bestandesparametern zu verwenden.\nThüringen Forst implementiert zurzeit als deutschlandweit erstes Bundesland eine Vorratsschätzung auf Bestadesebene auf der Grundlage von Stichprobeninventuren.\n\n\n\n\nFehrmann, L, P Magon, H Fuchs, K Staupendahl, und C Kleinn. 2020. „Optimierung von Design-Elementen der Betriebsinventur“.\n\n\nGadow, Klaus von. 2005. Forsteinrichtung - Analyse und Entwurf der Waldentwicklung. Göttingen: Universitätsverlag Göttingen. https://doi.org/10.17875/gup2005-248.\n\n\nStaupendahl, K, L Fehrmann, H Fuchs, C Kleinn, und P Magdon. 2020. „Neue Wege in der Forsteinrichtung“.\n\n\nSteinmann, Katharina, Daniel Mandallaz, Christian Ginzler, und Adrian Lanz. 2013. „Small area estimations of proportion of forest and timber volume combining Lidar data and stereo aerial images with terrestrial data“. Scandinavian Journal of Forest Research 28 (4): 373–85.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Moderne Methoden als Alternative zur Ertragstafel</span>"
+    ]
+  },
+  {
+    "objectID": "diskussion.html",
+    "href": "diskussion.html",
+    "title": "5  Kommen wir zurück zur Arbeitshypothese",
+    "section": "",
+    "text": "5.1 Diskussion\nHaben Sie Ihre Meinung geändert? hier kommt noch Mal die Umfrage des ersten Kapitel. Bitte beantworten Sie jetzt die zweite Frage.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kommen wir zurück zur Arbeitshypothese</span>"
+    ]
+  },
+  {
+    "objectID": "diskussion.html#diskussion",
+    "href": "diskussion.html#diskussion",
+    "title": "5  Kommen wir zurück zur Arbeitshypothese",
+    "section": "",
+    "text": "Welchen Stellenwert werden terrestrische Aufnahmen, wie Winkelzählproben und feste Probekreise in Zukunft haben?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kommen wir zurück zur Arbeitshypothese</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "Literaturverzeichnis",
+    "section": "",
+    "text": "Bitz, Michael. 2005. Vahlens Kompendium Der\nBetriebswirtschaftslehre. Vol. 2. Vahlen.\n\n\nBöckmann, Thomas. 2016. “Warum Sind Betriebsinventuren\nfür Die Forstliche Praxis Wichtig.”\nForstarchiv 87: 31–37.\n\n\nBöckmann, Thomas, Gerd-Carsten Höher, Carolin Kemper, and Henning\nSchmidtke. 2022. 130 Jahre „Waldbau Auf\nNatürlicher Grundlage“ in Erdmannshausen.\nVol. 63. Aus Dem Walde. Braunschweig: Niedersächsische\nLandesforsten. https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/boeckmann_2022_130_jahre_waldbau_auf_natuerlicher_grundlage_in_e-5QQISGAW.pdf.\n\n\nDavis, Lawrence S., K. Norman Johnson, Pete Bettinger, and Theodore E.\nHoward. 2001. Forest Management: To\nSustain Ecological, Economic, and\nSocial Values. 4th ed. New York:\nMcGraw-Hill Higher Education.\n\n\nFehrmann, L, P Magon, H Fuchs, K Staupendahl, and C Kleinn. 2020.\n“Optimierung von Design-Elementen Der Betriebsinventur.”\n\n\nGadow, Klaus von. 2005. Forsteinrichtung - Analyse Und Entwurf Der\nWaldentwicklung. Göttingen: Universitätsverlag Göttingen. https://doi.org/10.17875/gup2005-248.\n\n\nGregoire, Timothy G., and Harry T. Valentine. 2008. Sampling\nStrategies for Natural Resources and the Environment. Applied\nEnvironmental Statistics. Boca Raton, Fla. [u.a.]: Chapman &\nHall, CRC.\n\n\nHorvitz, Daniel G, and Donovan J Thompson. 1952. “A Generalization\nof Sampling Without Replacement from a Finite Universe.”\nJournal of the American Statistical Association 47 (260):\n663–85.\n\n\nKangas, Annika, Jyrki Kangas, and Mikko Kurttila. 2008. Decision\nSupport for Forest Management. Springer.\n\n\nPaul, Carola, and Robert Spannlang. 2019. “Forst:\nEinrichten Auf Bewegte Zeiten.”\nForstzeitung - Alles Rund Um Forst Und Technik, October. https://www.forstzeitung.at/content/holz/forstzeitung/de/persoenlichkeiten/interviews-aktuell/2019-10/forst--einrichten-auf-bewegte-zeiten.html.\n\n\nPrinz, Jakob. 2026. Konzeptionelle Überlegungen Zur\nNutzung von Synergiepotenzialen Zwischen\nPeriodischer Bestandesinventur\n(Bestandesbegang) Und Betriebsinventur.\nGöttingen: Masterarbeit an der Universität Göttingen (betreut von Kai\nHusmann und Lutz Fehrmann).\n\n\nSpellmann, Hermann. 2010. “Nachhaltige Waldbewirtschaftung Auf\nükologischen Grundlagen.” In\nWaldeigentum: Dimensionen Und Perspektiven, 99–116. Springer.\n\n\nStaupendahl, K, L Fehrmann, H Fuchs, C Kleinn, and P Magdon. 2020.\n“Neue Wege in Der Forsteinrichtung.”\n\n\nSteinmann, Katharina, Daniel Mandallaz, Christian Ginzler, and Adrian\nLanz. 2013. “Small Area Estimations of Proportion of Forest and\nTimber Volume Combining Lidar Data and Stereo Aerial Images with\nTerrestrial Data.” Scandinavian Journal of Forest\nResearch 28 (4): 373–85.",
+    "crumbs": [
+      "Literaturverzeichnis"
+    ]
+  }
+]

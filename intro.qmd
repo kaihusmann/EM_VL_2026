@@ -1,0 +1,300 @@
+# Forstplanung
+
+Die Waldbewirtschaftung – sei es zur Holzgewinnung, zum Schutz der Artenvielfalt oder für andere Ziele – erfordert Entscheidungen, die sowohl auf unserem Wissen über die Welt als auch auf menschlichen Werten beruhen [@davis_2001].
+
+## Definitionen
+
+- Die Zielsetzung (**welche Variable beschreibt das Ziel?**) und das Entscheidungsfeld (**welche Variablen wirken auf das Ziel?**) eines Planungssystems, sind subjektiv. Zielsetzungen folgen menschlichen Vorstellungen und Normen, sind also **normativ**. Die Erstellung des Planungssystems basiert auf (subjektivem) Fachwissen [@bitz2005vahlens, p. 6]. Sowohl bei den Ziel- als auch bei den Entscheidungsvariablen wird zwischen **Zustands**- und **Entwicklungsvariablen** unterschieden [@vongadow2005forsteinrichtung, p. 25-26, p. 119-120].
+
+- Innerhalb dieses Planungssystems sollte die Quantifizierung der entscheidungsrelevanten Variablen jedoch objektiv (**unverzerrt**) und hinreichend präzise (**genau genug**) sein. Inventuren sind die Grundlage der Forstplanung [@vongadow2005forsteinrichtung, p. 25 - 26]. Modelle können unterstützen, jedoch keinesfalls Handlungen vorgeben.
+
+## Arbeitshypothese
+
+Winkelzählproben und feste Probekreise werden auch in 20 Jahren noch unverzichtbar für die Forstplanung sein.
+
+::: {.callout-caution}
+## Wie stehen Sie dazu?
+Bitte Wählen Sie aus, ob Sie der Hypothese jetzt, also *zu Beginn der Veranstaltung*, zustimmen. *Nach der Veranstaltung* lassen Sie bitte unbeantwortet. Wir kommen später darauf zurück.
+:::
+
+<iframe src="https://kaihusmann.shinyapps.io/Hypothesen/" width="100%" height="600px" frameborder="0"></iframe>
+
+## Anforderungen an eine moderne Forstplanung
+
+Planungssysteme sind in sich geschlossene **Systeme aus Ziel- und Entscheidungsvariablen**, die für eine fundierte (gerade noch) ausreichend sind (Verhältnismäßigkeitsgrundsatz oder auch Grundsatz der **Parsimonie**). Laut @kangas2008decision[p. 3-4] benötigen forstliche Planungssysteme aufgrund ihrer Komplexität und ihrer langfristigen Auswirkungen zwingend eine konsistente quantitative Basis, die sich abhängig von Ihrer räumlichen und zeitlichen Auflösung jedoch stark unterscheidet. Aufgrund steigender Risiken und Unsicherheiten in der Waldbewirtschaftung steigen die Anforderungen an die **Präzision** forstbetrieblich relevanter Variablen, wie Holzvorrat und Sortimentierung, um auch in **Kalamitätssituationen** möglichst geordnet und zeitnah Entscheiden zu können [@paul_forst_2019]. Forstbetriebe treffen Entscheidungen nicht ausschließlich aus betrieblichen, sondern auch aus gesellschaftlichen und naturschutzfachlichen Gesichtspunkten. Insbesondere öffentliche Forstbetriebe haben den Auftrag zwischen **Zielkonflikten** zu balancieren [@spellmann2010nachhaltige, p. 100 - 101, @vongadow2005forsteinrichtung, p. 17].
+
+<button onclick="nextFrame()">Antworten</button>
+<img id="anim" src="img/Anforderungen_Forstplanung/Folie1.PNG" width="380">
+
+<script>
+const frames = ["img/Anforderungen_Forstplanung/Folie1.PNG", 
+"img/Anforderungen_Forstplanung/Folie2.PNG", 
+"img/Anforderungen_Forstplanung/Folie3.PNG",
+"img/Anforderungen_Forstplanung/Folie4.PNG",
+"img/Anforderungen_Forstplanung/Folie5.PNG",
+"img/Anforderungen_Forstplanung/Folie6.PNG",
+"img/Anforderungen_Forstplanung/Folie7.PNG",
+"img/Anforderungen_Forstplanung/Folie8.PNG",
+"img/Anforderungen_Forstplanung/Folie9.PNG",
+"img/Anforderungen_Forstplanung/Folie10.PNG"];
+let i = 0;
+
+function nextFrame() {
+  i = (i + 1) % frames.length;
+  document.getElementById("anim").src = frames[i];
+}
+</script>
+
+
+## Inventuren als Datengrundlage für die Forstplanung
+
+In Deutschland existieren forstliche Inventuren in unterschiedlichen räumlichen und zeitlichen Auflösungen, wobei nicht alle primär für planerische Zwecke im engeren forstbetrieblichen Sinne konzipiert sind, sondern zum Beispiel Zahlen für politische Entscheidungen liefern sollen, als Informationsquelle für die Holzwirtschaft oder für interessierte Bürgerinnen und Bürger dienen.
+
+::: {.callout-warning collapse="true"}
+## Welche Inventuren kennen Sie bereits und was sind deren eigentliche Ziele? An welche Akteurinnen und Akteure richten sich die Inventuren primär? Gesucht sind die drei in Bezug auf die Forstplanung relevantesten Inventuren.
+
+#### Bundeswaldinventur (BWI) {.unnumbered}
+
+Die BWI schätzt ca. 150 Zustandsvariablen und seit der ersten Wiederholungsaufnahme (2002) auch Entwicklungsvariablen im 10-jährigen Turnus über ganz Deutschland. Die BWI ist eine sehr breit angelegte Inventur, die sich an viele Akteurinnen und Akteure richtet.
+
+tbd
+
+#### Betriebsinventur (BI) {.unnumbered}
+Auch Stichprobeninventur oder Kontrollstichprobe genannt. tbd
+
+#### Bestandesbegang (B) {.unnumbered}
+
+tbd
+
+#### Des Weiteren gibt es {.unnumbered}
+
+in Deutschland u. a. noch die [Waldzustandserhebung](https://www.thuenen.de/de/fachinstitute/waldoekosysteme/projekte/bodenschutz-und-waldzustand/projekte-waldzustandserhebung/bundesweite-waldzustandserhebung), die [Bodenzustandserhebung](https://www.thuenen.de/de/bodenzustandserhebung) und die [Kohlenstoffinventur](https://www.bundeswaldinventur.de/kohlenstoffinventur-2027) sowie spezialisierte Inventuren, wie die Standortskartierung (siehe FPM 4),  Verbissinventuren, Vollzugsinventuren, Verjüngungsinventuren oder wissenschaftliche Inventuren.
+:::
+
+Auch wenn sich die Inventuren teils nicht primär an Forstbetriebe richten, können sie implizit, z. B. durch Broschüren, Artikel oder Ergebnisdatenbanken, und auch explizit durch Datenweitergabe für betriebliche Entscheidungen verwendet werden. Der zeitliche und räumliche Planungshorizont ...
+Kangas ... Ziele ...
+
+
+::: {.callout-warning collapse="true"}
+# In welchen räumlichen und zeitlichen Auflösungen werden die drei relevantesten Inventuren üblicherweise in der Forstplanug eingesetzt?
+
+
+
+::: {style="margin-left: -50px;"}
+```{r, echo=FALSE, warning=FALSE, message=FALSE}
+#| out-width: "100%" # Das muss zum Rendern der PDF deaktiviert werden.
+library(plotly)
+
+p <- plot_ly() %>%
+  # BWI rectangle
+  add_polygons(
+    x = c(2.5, 3.5, 3.5, 2.5, 2.5),
+    y = c(2, 2, 3.5, 3.5, 2),
+    fillcolor = "rgba(248, 118, 109, 0.4)",
+    line = list(color = "rgb(248, 118, 109)", width = 2),
+    visible = FALSE,
+    name = "BWI",
+    showlegend = FALSE,
+    hoverinfo = "skip"
+  ) %>%
+  add_text(
+    x = 3, y = 2.75,
+    text = "<b>BWI</b>",
+    textfont = list(size = 19, color = "rgb(248, 118, 109)"),
+    visible = FALSE,
+    name = "BWI label",
+    hoverinfo = "skip",
+    showlegend = FALSE
+  ) %>%
+  # BI rectangle
+  add_polygons(
+    x = c(1.75, 3, 3, 1.75, 1.75),
+    y = c(1.5, 1.5, 2.5, 2.5, 1.5),
+    fillcolor = "rgba(0, 186, 56, 0.4)",
+    line = list(color = "rgb(0, 186, 56)", width = 2),
+    visible = FALSE,
+    name = "BI",
+    showlegend = FALSE,
+    hoverinfo = "skip"
+  ) %>%
+  add_text(
+    x = 2.375, y = 2,
+    text = "<b>BI</b>",
+    textfont = list(size = 19, color = "rgb(0, 186, 56)"),
+    visible = FALSE,
+    name = "BI label",
+    hoverinfo = "skip",
+    showlegend = FALSE
+  ) %>%
+  # B rectangle
+  add_polygons(
+    x = c(1, 2.25, 2.25, 1, 1),
+    y = c(1, 1, 2, 2, 1),
+    fillcolor = "rgba(97, 156, 255, 0.4)",
+    line = list(color = "rgb(97, 156, 255)", width = 2),
+    visible = FALSE,
+    name = "B",
+    showlegend = FALSE,
+    hoverinfo = "skip"
+  ) %>%
+  add_text(
+    x = 1.625, y = 1.5,
+    text = "<b>B</b>",
+    textfont = list(size = 19, color = "rgb(97, 156, 255)"),
+    visible = FALSE,
+    name = "B label",
+    hoverinfo = "skip",
+    showlegend = FALSE
+  ) %>%
+  layout(
+    xaxis = list(
+      showline = FALSE, showgrid = FALSE,
+      zeroline = FALSE, showticklabels = FALSE,
+      title = "", range = c(-0.2, 3.7), fixedrange = TRUE
+    ),
+    yaxis = list(
+      showline = FALSE, showgrid = FALSE,
+      zeroline = FALSE, showticklabels = FALSE,
+      title = "", range = c(-0.2, 3.7), fixedrange = TRUE
+    ),
+    plot_bgcolor = "white",
+    paper_bgcolor = "white",
+    margin = list(l = 0, b = 30, t = 60, r = 10),
+    updatemenus = list(
+      list(
+        type = "buttons",
+        direction = "right",
+        x = 0.5,
+        xanchor = "center",
+        y = 1.15,
+        showactive = TRUE,
+        buttons = list(
+          list(
+            label = "Leer",
+            method = "restyle",
+            args = list("visible", list(FALSE, FALSE, FALSE, FALSE, FALSE, FALSE))
+          ),
+          list(
+            label = "BWI",
+            method = "restyle",
+            args = list("visible", list(TRUE, TRUE, FALSE, FALSE, FALSE, FALSE))
+          ),
+          list(
+            label = "BI",
+            method = "restyle",
+            args = list("visible", list(FALSE, FALSE, TRUE, TRUE, FALSE, FALSE))
+          ),
+          list(
+            label = "B",
+            method = "restyle",
+            args = list("visible", list(FALSE, FALSE, FALSE, FALSE, TRUE, TRUE))
+          ),
+          list(
+            label = "Alle",
+            method = "restyle",
+            args = list("visible", list(TRUE, TRUE, TRUE, TRUE, TRUE, TRUE))
+          )
+        )
+      )
+    ),
+    annotations = list(
+      list(
+        x = 3.5, y = 0.75, ax = 0.75, ay = 0.75,
+        xref = "x", yref = "y", axref = "x", ayref = "y",
+        showarrow = TRUE, arrowhead = 2, arrowsize = 1.5,
+        arrowwidth = 2, arrowcolor = "black"
+      ),
+      # X-axis title (moved down)
+      list(
+        x = 2.0, y = 0.42, xref = "x", yref = "y",
+        text = "<b>Räumliche Auflösung</b>",
+        showarrow = FALSE, font = list(size = 18)
+      ),
+      # X category labels (moved up slightly)
+      list(x = 1, y = 0.65, xref = "x", yref = "y",
+           text = "Bestand", showarrow = FALSE,
+           font = list(size = 14, color = "gray30")),
+      list(x = 2, y = 0.65, xref = "x", yref = "y",
+           text = "Betrieb", showarrow = FALSE,
+           font = list(size = 14, color = "gray30")),
+      list(x = 3, y = 0.65, xref = "x", yref = "y",
+           text = "Region", showarrow = FALSE,
+           font = list(size = 14, color = "gray30")),
+      list(
+        x = 0.75, y = 3.5, ax = 0.75, ay = 0.75,
+        xref = "x", yref = "y", axref = "x", ayref = "y",
+        showarrow = TRUE, arrowhead = 2, arrowsize = 1.5,
+        arrowwidth = 2, arrowcolor = "black"
+      ),
+      # Y-axis title (moved left)
+      list(
+        x = 0.42, y = 2.0, xref = "x", yref = "y",
+        text = "<b>Zeitliche Auflösung</b>",
+        showarrow = FALSE, font = list(size = 18), textangle = -90
+      ),
+      # Y category labels (moved right slightly)
+      list(x = 0.65, y = 1, xref = "x", yref = "y",
+           text = "Kurz", showarrow = FALSE,
+           font = list(size = 14, color = "gray30"), textangle = -90),
+      list(x = 0.65, y = 2, xref = "x", yref = "y",
+           text = "Mittel", showarrow = FALSE,
+           font = list(size = 14, color = "gray30"), textangle = -90),
+      list(x = 0.65, y = 3, xref = "x", yref = "y",
+           text = "Lang", showarrow = FALSE,
+           font = list(size = 14, color = "gray30"), textangle = -90)
+    ),
+    shapes = list(
+      list(type = "line",
+           x0 = 0.75, y0 = 0.75, x1 = 3.45, y1 = 0.75,
+           xref = "x", yref = "y",
+           line = list(color = "black", width = 2)),
+      list(type = "line",
+           x0 = 0.75, y0 = 0.75, x1 = 0.75, y1 = 3.45,
+           xref = "x", yref = "y",
+           line = list(color = "black", width = 2))
+    )
+  ) %>%
+  config(displayModeBar = FALSE)
+
+p
+```
+:::
+:::
+
+
+## Inventurmethoden
+
+In seinem Lehrbuch stellt @vongadow2005forsteinrichtung[17, 26] fest, dass die Forstplanung sich auf Veränderungen einstellen muss, da der Informationsbedarf steigt und über rein forstbetriebliche Fragestellungen hinausgeht. Dabei gilt das Prinzip der *Multiquellennutzung*, welches besagt, dass aus Gründen der Kostenersparnis bereits vorhandene Daten bei der Inventurplanung berücksichtigt werden sollen.
+
+::: {.callout-tip collapse="true"}
+## Leseempfehlung @vongadow2005forsteinrichtung
+
+Das Lehrbuch der Vorlesung „Forsteinrichtung” ist einerseits aus historischer Sicht interessant, da es das Zusammenspiel der unterschiedlichen Inventuren für unterschiedliche Ebenen der Forstplanung zu der Zeit ausführlich beschreibt. Es leitet verständlich her, welche Inventurverfahren für betriebsinterne und -externe Variablen sinnvoll sind und wo zu der Zeit und in der Zukunft Synergiepotenziale dieser teils neuen Inventuren liegen könnten.
+
+Andererseits sind die Überlegungen des Buchs auch heute noch unmittelbar aktuell, da die Inventuren sowohl theoretisch (Statistik, methodischer Inventuraufbau usw.) als auch praktisch (Umsetzung, Messverfahren, usw.) sehr verständlich erläutert werden. Diese theoretischen und praktischen Kenntnisse bilden die Grundlage für moderne, integrierte Inventuren, wenn z.B. terrestrische Daten mit terrestrischen Daten einer weiteren Inventur oder anderen  Daten, wie Satellitendaten, Laserscanningdaten oder Befliegungsdaten verbunden werden sollen.
+:::
+
+Um die Frage zu beantworten, wie die Synergiepotenziale dieser beiden Inventurverfahren ausgeschöpft werden können, lohnt sich ein Blick auf die Praxis. Im Rahmen einer laufenden Masterarbeit @prinz_konzeptionelle_2026 haben etwa die Hälfte der 96 Forsteinrichtungs-Beauftragten aus den Landes- und größten Privatbetrieben  angegeben, dass Synergiepotenziale zwischen dem Bestandesbegang und der häufig parallel durchgeführten Betriebsinventur"eher nicht" oder "überhaupt nicht" der Meinung sind, dass die Synergiepotenziale ausgeschöpft werden.
+
+![Umfrageergebnisse (n = 96) zu Synergiepotenzialen der aktuellen Inventurverfahren der öffentlichen Forstbetriebe und der größten Privatwaldbetriebe von @prinz_konzeptionelle_2026.](img/Umfrage_Synergiepotenziale/Folie2.PNG){#fig-synergiepot1}
+
+Ca. 40 % der Expertinnen und Experten der Ansicht, dass die klassische Forsteinrichtung mit dem Bestandesbegang als Inventurverfahren die heutigen Ansprüche an ein Betriebswerk nicht erfüllt.
+
+![Umfrageergebnisse (n = 96) zu Synergiepotenzialen der aktuellen Inventurverfahren der öffentlichen Forstbetriebe und der größten Privatwaldbetriebe von @prinz_konzeptionelle_2026.](img/Umfrage_Synergiepotenziale/Folie1.PNG){#fig-synergiepot2}
+
+Es scheint also, als
+
+- seien würden die **Praxisanforderungen** an die Forstplanung von der Forsteinrichtung zu großen Teilen **nicht erfüllt** werden.
+- Gleichwohl werden vorhandene, hochqualitative Daten nicht vollständig in Wert gesetzt, da die **Synergiepotenziale** der relevantesten verfügbaren Inventurverfahren **Bestandesbegang** und **Stichprobeninventur** (tbd. Begriffe harmonisieren) nur selten ausgenutzt werden.
+
+Moderne Methoden der **Statistik** (Data Science) sowie Methoden der **künstlichen Intelligenz** bieten große Potenziale das Datenportfolio weiter zu ergänzen, z. B. durch 
+
+- **Fernerkundungs-** oder 
+- **Laserscanningdaten**.
+
+
+*Aber woran liegt es, dass die Potenziale der vorhandenen Datenquelle nicht voll ausgeschöpft werden?*
+
+Es kann davon ausgegangen werden, dass **Digitalisierung** in der Forstplanung **kein großes Hemmnis** darstellt. Die Rechenkapazitäten und die Datenkompatibiltät sind für die Datenintegration für forstplanerische Fragestellungen ausreichend  @paul_forst_2019.
+
+Der Blick auf die **Inventurstatistik** des Bestandesbegangs und der Stichprobeninventur offenbart Kompatibilitäten für Synergiepotenziale und Schwierigkeiten.

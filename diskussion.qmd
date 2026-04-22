@@ -1,0 +1,9 @@
+# Kommen wir zurück zur Arbeitshypothese
+
+Haben Sie Ihre Meinung geändert? hier kommt noch Mal die Umfrage des ersten Kapitel. Bitte beantworten Sie jetzt die zweite Frage.
+
+<iframe src="https://kaihusmann.shinyapps.io/Hypothesen/" width="100%" height="600px" frameborder="0"></iframe>
+
+## Diskussion
+
+- Welchen Stellenwert werden terrestrische Aufnahmen, wie Winkelzählproben und feste Probekreise in Zukunft haben?

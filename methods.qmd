@@ -1,0 +1,30 @@
+# Moderne Methoden als Alternative zur Ertragstafel
+
+*Welche Möglichkeiten bestehen, diese bekannte Verzerrung zu verhindern?* 
+
+und 
+
+*Müssen wir diese Verzerrung eigentlich überhaupt verhindern?*
+
+Diese Fragen beschäftigen Wissenschaft und Praxis. Nach einer Richtlinie des Bundesminiusteriums der Finanzen von 2017 können die steuerlichen Nutzungssätze eines Forstbetriebes auch über Stichprobenverfahen geschätzt werden. Eine valide, durchaus forstliche relevante [@fehrmann2020optimierung], Möglichkeit ist es also
+
+- auf kleinflächige Schätzungen für die forstliche Planung auf der **Bestandesebene zu verzichten**.
+
+Da hierdurch der Bestandesbegang entfällt, ist die Variante ökonomisch attraktiv. Eine grundsätzliche weitere Möglichkeit ist es, fehlende bzw. nicht-erhobene Daten auf der Bestandesebene modellgestützt zu ergänzen [@staupendahl2020neue]. Auch in diesem Zusammenhang spricht man von konsistenten Modellen, wenn diese Modelle grundsätzlich in der Lage sind, den wahren Wert zu schätzen [@vongadow2005forsteinrichtung].
+
+Neben konsistenten Schätzern gibt es auch konsistente statistische Methoden und KI Methoden. Die einfachste konsistente Schätzung sind 
+
+- aktualisierte Ertragstafeln, wie z. B. die DynET der NW-FVA.
+
+Diese sind zwar konsistent, jedoch trotzdem sehr idealtypisch, sodass sie deultich unter- oder überbestocke Bestände sowie Mischbestände schlechter widerspiegelt als durchschnittliche Bestände.
+
+- Fortgeschrittene Statistische Methoden, wie z. B.
+  - kleinräumige Extrapolation oder
+  - modellassistierte Kleingebietsschätzungen [@steinmann2013small]
+  sowie
+- Methoden der künstlichen Intelligenz
+
+bieten Potenziale, die Umliegenden Inventurdaten zur konsistenten Schätzung von Bestandesparametern zu verwenden.
+
+Thüringen Forst implementiert zurzeit als deutschlandweit erstes Bundesland eine Vorratsschätzung auf Bestadesebene auf der Grundlage von Stichprobeninventuren.
+

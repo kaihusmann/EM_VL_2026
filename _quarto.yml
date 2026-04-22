@@ -1,0 +1,46 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "*Waldinventur und forstliche Planung*"
+  author: "Kai Husmann"
+  date: "2026-04-22"
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - stat.qmd
+    - bias.qmd
+    - methods.qmd
+    - diskussion.qmd
+    - references.qmd
+
+lang: de
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  #pdf: # Wenn ein PDF gerendert werden soll, muss noch der Kommentar in intro.qmd berücksichtigt werden.
+    #documentclass: scrreprt
+
+# output:
+#   pdf:
+#     keep-tex: true
+# prefer-html: true
+
+css: styles.css
+
+editor: source
+
+language: 
+  title-block-author-single: "Autor"
+  title-block-published: "Datum"
+  
+resources:
+  - img/Anforderungen_Forstplanung
+  
+  

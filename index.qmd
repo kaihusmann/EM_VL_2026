@@ -1,0 +1,29 @@
+# Vorwort {.unnumbered}
+
+Dieses veranstaltungsbegleitende Material führt Sie durch die heutige Veranstaltung. Es bietet Informationen zu den relevantesten Inventurverfahren in der Forstplanung,
+
+
+## Wissenswertes zur Orientierung
+
+::: {.callout-caution}
+## Wichtige Wegmarken, 
+wie Aufgaben oder andere interaktive Einheiten, erkennen Sie an der gelben Pylone.
+:::
+
+::: {.callout-tip}
+## Tipps oder Verweise,
+zum Beispiel auf andere Materialien, Lehrveranstaltungen oder Literatur, werden mit der grünen Glühbirne gekennzeichnet.
+:::
+
+::: {.callout-warning collapse="true"}
+## Das rote Ausrufezeichen signalisiert Stopp! Denken Sie zunächst selbst über die Antwort nach, bevor Sie den Inhalt durch Tippen öffnen.
+So wird Ihnen beim Lesen nichts vorweggenommen.
+:::
+
+## Qualifikationsziele und Lehrkontext
+
+Qualifikationsziele der Probelehrveranstaltung sind es, 
+
+  - die wichtigsten **Forstplanungsverfahren** vorzustellen, in denen **Winkelzählproben** und feste **Probekreise** aktuell angewendet werden,
+  - einen Ausblick auf **Synergiepotenziale** zwischen diesen Verfahren zu geben und 
+  - einzuschätzen, wie sie sich **zukünftig** durch **künstliche Intelligenz** entwickeln könnten oder wo der Einsatz **künstlicher Intelligenz** bereits geplant ist.

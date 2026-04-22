@@ -1,0 +1,103 @@
+# Statistik
+```{r}
+#| echo: false
+library(webexercises)
+```
+Damit verlassen wir die subjektive, normative Ebene der Zielsetzung einer Forstplanung und widmen uns der **objektiven Schätzung** der *Bestandesgrundfläche* $G$ [m$^2$/ha] und *stehender Holzvorrat* $V$ [m$^3$] als zwei der relevantesten **Variablen** für die mittelfristige Forstplanung.
+
+## Inventurstatistik
+
+Bevor die Synergien zwischen den beiden den wichtigsten Schätzmethoden für die Forstplanung aufgedeckt werden können, werden diese zunächst einzeln vorgestellt. 
+
+::: {.callout-caution}
+## Expertenteamphase, Bearbeitungszeit: 10 Minuten.
+
+Bitte finden Sie sich zu drei etwa gleichgroßen Teams zusammen. Nach der Teamfindung öffnen Sie bitte das Bearbeitungsfeld Ihres Teams.
+:::
+
+::: {.callout-tip collapse="true"}
+### Team *Konsistenter Schätzer*
+
+In der Veröffentlichung von @horvitz1952generalization werden viele Grundlagen für die forstliche Stichprobeninventur gelegt und zusammengefasst. Deswegen werden forstliche Inventur-Hochrechnungsformeln (Schätzern) auch oft Horvitz-Thompson-Schätzer genannt. In der modernen Schreibweise von @gregoireSamplingStrategiesNatural2008[S.255], lautet dieser *generalisierte Schätzer für stratifizierte Stichproben*
+
+$$
+\begin{equation}
+\hat{\tau}=\frac{1}{m} \sum_{s=1}^{m}  \sum_{\mathcal{U}_k \in {\mathbb{P}}_s} \frac{y_k}{b_k}
+\end{equation}
+$$
+Verwenden Sie die Auszüge aus der Originalveröffentlichung von @horvitz1952generalization, (https://www.stat.cmu.edu/~brian/905-2008/papers/Horvitz-Thompson-1952-jasa.pdf) um zu vervollständigen. Der Horvitz-Thompson-Schätzer enthält folgende Elemente:
+
+- $\hat{\tau}$ ist die Schätzung für die gewünschte Variable (in der entsprechenden Einheit der Variablen)
+- $m$ ist die Anzahl der Stichproben in der Flächeneinheit
+- $\mathcal{U}_k \in {\mathbb{P}}_s$ ist die Menge der erhobenen Bäume in Stichprobe $s$
+- $k$ ist `r mcq(c("der Index für die Stichprobenpunkte", answer = "der Index für die Bäume", "die Proportionalitätskonstante"))`
+- $y_k$ ist `r mcq(c("die Erhebungswahrscheinlichkeit", answer = "die Messung der Zielvariablen"))` `r mcq(c(answer = "des Baums k", "des Stichprobenpunkts k", "für die Regionalisierung"))`
+- $b_k$ ist `r mcq(c(answer = "die Erhebungswahrscheinlichkeit", "die Messung der Zielvariablen"))` `r mcq(c("des Baum k", answer = "des Stichprobenpunktes k", "der Konstanten k"))`
+
+Was zeichnet einen konsistenten Schätzer also aus? Überlegen Sie in Ihrem Team, welche Eigenschaften dieser von Horwitz und Thompson vorgestellte generelle Schätzer hat.
+
+Der Horvitz-Thompson-Schätzer ist konsistent. Das heißt er ist grundsätzlich geeignet, den Wahren Wert von kontinuierlichen Variablen in einer Grundgesamtheit `r mcq(c(answer = "Verzerrungsfrei (unbiased)", "genau (unbiased)", "effizient"))` zu schätzen, sofern von den Bäumen `r mcq(c("der Grundgesamtheit", answer = "der Stichprobe"))`
+`r mcq(c("die Koordinaten bekannt", answer = "die Zielvariable und die Erhebungswahrscheinlichkeit bekannt", answer = "die Erhebungswahrscheinlichkeiten gleich"))` sind und die Auswahl der Stichprobenpunkte `r mcq(c(answer = "zufällig oder systematisch", "systematisch", "zufällig", "an repräsentativen Stellen"))` erfolgt.
+
+Horvitz-Thompson liefern auch einen generellen Schätzer für die Schätzung der Varianz. Er lautet
+
+$$
+\hat{v}=\frac{1}{m(m-1)} \sum_{s=1}^{m} (\hat{\tau}_{s} - \hat{\tau})^2
+$$
+
+Wobei $\hat{\tau}_s$ die Schätzung auf der Stichprobenpunktebene ist. Aus dem Varianzschätzer folgt, dass bei einen konsistenten Schätzer `r mcq(c("die Varianzschätzung nicht möglich ist.", answer  = "die Präzision mit der Anzahl der Inventurpunkte m zunimmt", "m Stichprobenpunkte hinreichend genau sind."))`
+:::
+
+::: {.callout-tip collapse="true"}
+### Team *Winkelzählprobe*
+
+Die Winkelzählprobe nach Bitterlich (1948) ist laut @horvitz1952generalization[p. 247] ein ausgeklügeltes Stichprobenverfahren für präzise und schnelle Schätzungen der wichtigsten Information in Waldbeständen, bei dem automatisch zwischen Präzision und Messaufwand abgewogen wird. Bei der Winkelzählprobe verfügt jeder Baum $k$ über eine Einschlussfläche, die von seinem BHD $d_k$ und dem Zählfaktor $\alpha$ abhängt, als
+
+$$
+R_k=\alpha\frac{d_k}{2}
+$$
+Wird der Stichprobenpunkt von dieser Fläche umschlossen, so wird dieser Baum Teil der Stichprobe. In der Praxis wird durch optische Messgeräte (Spiegelrelaskop, Winkelprisma etc.) festgelegt, ob die umschließende Fläche eines Baums bis zu der Messpunkt reicht. Es folgt, dass jeder Baum der Stichprobe `r mcq(c(answer = "eine Erhebungswahrscheinlichkeit hat.", "keine Erhebungswahrscheinlichkeit hat.", "nur sehr starke Bäume erhoben werden."))`
+
+Es folgt, dass bei der Winkelzählprobe ist, dass die Grundfläche die umschließende Fläche definiert gleichzeitig auch eine Zielvariable ist.
+:::
+
+
+::: {.callout-tip collapse="true"}
+### Team *Fester Probekreis*
+In festen Probekreisen wird eine kreisförmige Fläche um den Stichprobenmittelpunkt festgelegt. Innerhalb dieser Fläche werden alle Bäume erhoben. Daraus folgt, dass alle Bäume der Stichprobe `r mcq(c(answer = "die selben", "keine", "unterschiedliche"))` Erhebungswahrscheinlichkeiten haben.
+:::
+
+
+::: {.callout-caution}
+## Stammteamphase, Bearbeitungszeit: 10 Minuten.
+
+Bitte finden Sie sich zu drei neuen, wieder etwa gleichgroßen Teams zusammen. Achten Sie darauf, dass mindestens ein\*e Expert\*in je Thema in jedem neu entstandenen Stammteam vertreten ist. Jedes Stammteam bearbeitet bitte den folgenden Block:
+:::
+
+::: {.callout-tip collapse="true"}
+### Konsistenz der Schätzer
+
+Bitte diskutieren Sie im Stammteam.
+
+`r longmcq(c(answer = "**Ja**, der Schätzer für **feste Probekreise** ist ein konsistenter Schätzer für die **Bestandesgrundfläche**, weil die", "**Nein**, der Schätzer für **feste Probekreise** ist kein konsistenter Schätzer für die **Bestandesgrundfläche**, weil die"))`
+
+- Erhebungswahrscheinlichkeit `r mcq(c(answer = "jedes Baumes bekannt ist", "jedes Baumes gleich ist", "jedes Baumes unbekannt ist"))` und weil
+- die Kreisfläche als Zielvariable auf Einzelbaumebene `r mcq(c(answer = "jedes Baumes bekannt ist", "jedes Baumes gleich ist", "jedes Baumes unbekannt ist"))`
+
+`r longmcq(c(answer = "**Ja**, der Schätzer für **feste Probekreise** ist ein konsistenter Schätzer für den **stehenden Vorrat**, weil die", "**Nein**, der Schätzer für **feste Probekreise** ist kein konsistenter Schätzer für den **stehenden Vorrat**, weil die"))`
+
+- Erhebungswahrscheinlichkeit `r mcq(c(answer = "jedes Baumes bekannt ist", "jedes Baumes gleich ist", "jedes Baumes unbekannt ist"))` und weil die
+- Kreisfläche als Zielvariable auf Einzelbaumebene `r mcq(c(answer = "jedes Baumes bekannt ist", "jedes Baumes gleich ist", "jedes Baumes unbekannt ist"))`.
+
+`r longmcq(c(answer = "**Ja**, der Schätzer für die **Winkelzählprobe** ist ein konsistenter Schätzer für die **Bestandesgrundfläche**, weil die", "**Nein**, der Schätzer für die **Winkelzählprobe** ist kein konsistenter Schätzer für die **Bestandesgrundfläche**, weil die"))`
+
+- Erhebungswahrscheinlichkeit `r mcq(c(answer = "jedes Baumes bekannt ist", "jedes Baumes gleich ist", "jedes Baumes unbekannt ist"))` und weil
+- die Kreisfläche als Zielvariable auf Einzelbaumebene `r mcq(c(answer = "jedes Baumes bekannt ist", "jedes Baumes gleich ist", "jedes Baumes unbekannt ist"))`
+
+`r longmcq(c(answer = "**Ja**, der Schätzer für die **Winkelzählprobe** ist ein konsistenter Schätzer für den **stehenden Vorrat**, weil die", "**Nein**, der Schätzer für die **Winkelzählprobe** ist kein konsistenter Schätzer für den **stehenden Vorrat**, weil die"))`
+
+- Erhebungswahrscheinlichkeit `r mcq(c(answer = "jedes Baumes bekannt ist", "jedes Baumes gleich ist", "jedes Baumes unbekannt ist"))` und weil die
+- Kreisfläche als Zielvariable auf Einzelbaumebene `r mcq(c(answer = "jedes Baumes bekannt ist", "jedes Baumes gleich ist", "jedes Baumes unbekannt ist"))`.
+
+:::
+

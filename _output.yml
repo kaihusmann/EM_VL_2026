@@ -1,0 +1,32 @@
+bookdown::bs4_book:
+  df_print: kable
+  theme:
+    primary: '#0d6efd'
+  lib_dir: libs
+  split_bib: no
+  css: include/webex.css
+  includes:
+    after_body: include/webex.js
+  md_extensions: -smart
+bookdown::gitbook:
+  df_print: kable
+  number_sections: yes
+  self_contained: no
+  highlight: default
+  config:
+    toc:
+      collapse: subsection
+      scroll_highlight: yes
+      before: ~
+      after: ~
+    edit: ~
+    download: ~
+    fontsettings:
+      theme: white
+      family: sans
+      size: 2.0
+    info: yes
+  css: www/webex.css
+  includes:
+    after_body: www/webex.js
+  md_extensions: -smart
