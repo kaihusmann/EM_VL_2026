@@ -57,22 +57,19 @@ In Deutschland existieren forstliche Inventuren in unterschiedlichen räumlichen
 
 Die BWI schätzt ca. 150 Zustandsvariablen und seit der ersten Wiederholungsaufnahme (2002) auch Entwicklungsvariablen im 10-jährigen Turnus über ganz Deutschland. Die BWI ist eine sehr breit angelegte Inventur, die sich an viele Akteurinnen und Akteure richtet.
 
-tbd
-
 #### Betriebsinventur (BI) {.unnumbered}
-Auch Stichprobeninventur oder Kontrollstichprobe genannt. tbd
+Auch Stichprobeninventur oder Kontrollstichprobe genannt. Sie richtet sich an die Leitung von Forstbetrieben und wird eher für die strategische Planung eingesetzt. Sie wird zunehmend auch für die Mittelfristige Forstplanung verwendet.
 
 #### Bestandesbegang (B) {.unnumbered}
 
-tbd
+Der Bestandesbegang ist klassischerweise der Arbeitsschritt des Forsteinrichtenden, in dem sowohl die Datenerhebung auf der kleinsten Planungseinheit als auch die Nutzungsplanung der folgenden 10-Jahresperiode festgelegt wird.
 
 #### Des Weiteren gibt es {.unnumbered}
 
 in Deutschland u. a. noch die [Waldzustandserhebung](https://www.thuenen.de/de/fachinstitute/waldoekosysteme/projekte/bodenschutz-und-waldzustand/projekte-waldzustandserhebung/bundesweite-waldzustandserhebung), die [Bodenzustandserhebung](https://www.thuenen.de/de/bodenzustandserhebung) und die [Kohlenstoffinventur](https://www.bundeswaldinventur.de/kohlenstoffinventur-2027) sowie spezialisierte Inventuren, wie die Standortskartierung (siehe FPM 4),  Verbissinventuren, Vollzugsinventuren, Verjüngungsinventuren oder wissenschaftliche Inventuren.
 :::
 
-Auch wenn sich die Inventuren teils nicht primär an Forstbetriebe richten, können sie implizit, z. B. durch Broschüren, Artikel oder Ergebnisdatenbanken, und auch explizit durch Datenweitergabe für betriebliche Entscheidungen verwendet werden. Der zeitliche und räumliche Planungshorizont ...
-Kangas ... Ziele ...
+Auch wenn sich die Inventuren teils nicht primär an Forstbetriebe richten, können sie implizit, z. B. durch Broschüren, Artikel oder Ergebnisdatenbanken, und auch explizit durch Datenweitergabe für betriebliche Entscheidungen verwendet werden.
 
 
 ::: {.callout-warning collapse="true"}
