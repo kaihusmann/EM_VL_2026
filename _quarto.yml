@@ -24,6 +24,10 @@ format:
     theme:
       - cosmo
       - brand
+    css: 
+      - webex.css  
+      - print.css
+    include-after-body: webex_include.html
   #pdf: # Wenn ein PDF gerendert werden soll, muss noch der Kommentar in intro.qmd berücksichtigt werden.
     #documentclass: scrreprt
 
@@ -42,5 +46,6 @@ language:
   
 resources:
   - img/Anforderungen_Forstplanung
-  
-  
+  - webex.css
+  - webex.js
+  - webex_include.html

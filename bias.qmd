@@ -1,27 +1,10 @@
 # Schätzereigenschaften im Praxistest
 
-Fassen wir also zusammen, was diese Schätzereigenschaften der Winkelzählprobe und von festen Probekreisen für die Forstplanung bedeuten. Was folgt für die praktizierten Inventur und wie könnten die Verfahren in Zeiten von Digitalisierung und KI weiterentwickelt werden?
+*Wie wirken sich die theoretischen Schätzereigenschaften in der Praxis aus?*
 
-## Beitrag der Inventurmethoden zur Forstplanung
+In der folgenden schematischen Abbildung bilden die Achsen die tatsächlichen Werte der Variablen in der Population ab. Die Punkte sind hypothetische Schätzungen der Bestandesgrundfläche und des stehenden Vorrates mit unterschiedlichen Methoden.
 
-Der Blick in die Praxis bestätigt, dass
-
-- die **Stichprobeninventur** erwartungsgemäß **unverzerrte** Ergebnisse auf der Ebene von Forstbetrieben bzw. Forstämtern liefert und, dass
-- die **Präzision** der Variablen vom Messaufwand abhängt [@bockmann2016betriebsinventuren].
-
-Im Landeswald Niedersachsens wird beispielsweise zurzeit die dritte vollflächige Stichprobeninventur durchgeführt (bei den Niedersächsischen Landesforsten **Betriebsinventur** genannt). Thüringen schätzt die Datenverlässlichkeit der Stichprobeninventurdaten so hoch ein, dass sie in die Forsteinrichtung integriert werden.
-
-Und auch die **Bundeswaldinventur** liefert seit 1987
-
-- **unverzerrte Ergebnisse**.
-
-Wobei zu dem Zusammenhang zwischen Messaufwand und Präzision keine praktischen Schlüsse gezogen werden können, da nur der Zählfaktor 4 angewendet wird.
-
-*Die praktischen Erfahrungen bestätigen also, dass die beiden konsistenten Schätzer tatsächlich zu unverzerrten Schätzungen führen.*
-
-*Wodurch ist also die in der Literatur beschriebene deutliche [@bockmann_130_2022] Vorratsunterschätzung bei der Forsteinrichtung begründet?*
-
-::: {style="margin-left: -50px;"}
+::: {style="margin-left: -50px; max-width: 500px; margin-right: auto;"}
 ```{r}
 #| echo: false
 #| out-width: "100%"
@@ -29,6 +12,7 @@ Wobei zu dem Zusammenhang zwischen Messaufwand und Präzision keine praktischen 
 #| fig-width: 3.8
 #| warning: false
 #| message: false
+
 
 library(plotly)
 
@@ -136,7 +120,7 @@ p <- p %>%
     ),
     plot_bgcolor = "white",
     paper_bgcolor = "white",
-    margin = list(l = 80, b = 10, t = 30, r = 20, pad = 0),
+    margin = list(l = 120, b = 10, t = 30, r = 20, pad = 0),
     shapes = list(
       list(
         type = "line",
@@ -169,7 +153,7 @@ p <- p %>%
       list(
         active = 4,
         currentvalue = list(
-          prefix = "Messaufwand: ",
+          prefix = "Messaufwand m: ",
           visible = TRUE,
           xanchor = "center",
           font = list(size = 14)
@@ -198,7 +182,7 @@ p <- p %>%
         font = list(size = 18)
       ),
       list(
-        x = -0.15, y = 0.62,
+        x = -0.22, y = 0.62,
         xref = "paper", yref = "paper",
         text = "<b>Stehender Vorrat (m³/ha)</b>",
         showarrow = FALSE,
@@ -217,4 +201,86 @@ p
 ```
 :::
 
-in den meisten Bundesländern, z. B. Hessen und Niedersachsen, wird die **Bestandesgrundfläche** beim **Bestandesbegang** über die Winkelzählprobe geschätzt. Diese ist folglich potenziell unverzerrt. Da die Auswahl der Stichprobenpunkte jedoch dem Einrichtenden obliegt, ist eine **Verzerrung nicht ausgeschlossen**. Gravierender ist jedoch die **Verzerrung bei der Vorratsschätzung**. Diese ist größtenteils auf die Anwendung unterschätzender (verzerrende) Ertragstafeln zurückzuführen [@vongadow2005forsteinrichtung, p.43-44]. Unverzerrte Vorratsschätzungen sind mit der Winkelzählprobe zwar grundsätzlich möglich @horvitz1952generalization[p. 247], wären im Rahmen des Bestandesbegangs jedoch unverhältnismäßig aufwendig.
+## Beitrag der Inventurmethoden zur mittelfristigen Forstplanung
+
+Der Blick in die Praxis bestätigt, dass sich die **Betriebsinventur** als **wirksame Kontrolle** der multikriteriellen Betriebsziele in der Praxis bewährt hat [@bockmann2016betriebsinventuren]. Sie liefert
+
+- erwartungsgemäß **unverzerrte** Schätzungen auf der Ebene von Forstbetrieben bzw. Forstämtern.
+- Die **Präzision** steigt mit dem Messaufwand.
+- Der **Schätzfehler** kann  über die Varianzformel ex-post berechnet werden und liefert damit eine Einschätzung für die **Verlässlichkeit** der Schätzungen.
+
+Und auch die **Bundeswaldinventur** liefert seit 1987
+
+- sowohl **unverzerrte Schätzungen** 
+- als auch **verlässliche Schätzfehler** [u. a. @riedel2017nationale].
+
+
+## Unterschätzung des Vorrates bei der mittelfristigen Forstplanung
+
+Wodurch ist also die in der Literatur beschriebene und sehr praxisrelevante deutliche [@bockmann_130_2022] 
+
+- tendenzielle **Vorratsunterschätzung** bei der **Forsteinrichtung** 
+
+begründet?
+
+*Ein Blick auf den idealtypischen Ablauf der Forsteinrichtung zeigt mögliche Antworten auf diese Frage.*
+
+::: {.callout-tip}
+## Schätzung von Bestandesgrundfläche und stehendem Vorrat bei der Forsteinrichtung
+
+Dieser idealtypische Ablauf der Schätzung von Bestandesgrundfläche und stehendem Vorrat ist den aktuellen Handlungsanweisungen von HessenForst, den Niedersächsichen Landesforsten und den Landesforsten Rheinland-Pfalz entlehnt, wird jedoch zurzeit in den meisten anderen Bundesländern ähnlich durchgeführt. *Hier ist jedoch viel in Bewegung.* Üblicherweise wird die kleinste organisatorische Einheit (Bestand) begangen.
+
+::: {.callout-tip collapse="true}
+## Vorklärung
+
+In der Regel auf der vorigen Forsteinrichtung basierende Einschätzung des **Alters** der Baumarten und Schichten.
+:::
+
+
+::: {.callout-tip collapse="true}
+## Grundflächenschätzung beim Bestandesbegang
+
+Die Grundflächenschätzung erfolgt beim Bestandesbegang durch Winkelzählproben. Die Auswahl der Stichprobenpunkte obliegt der\*dem Einrichtenden. 
+
+- *Team konsistenter Schätzer wittert einen Verstoß gegen die Konsistenzvoraussetzungen (Zufallsauswahl)!*
+
+Die Anzahl der Stichprobenpunkte ist ebenfalls bestandesindividuell einzuschätzen. Häufig werden die Zwischenergebnisse der Winkekzählproben nicht dokumentiert.
+
+- Die *Präzision* kann zwischen Aufnahmepunkten schwanken und sie steht zur Einschätzung der Verlässlichkeit nicht zur Verfügung.
+:::
+
+::: {.callout-tip collapse="true}
+## Ergänzung des stehenden Vorrats
+
+Den stehenden Vorrat beim Bestandesbegang zu erheben, wäre möglich [@horvitz1952generalization, p. 247], aber unverhältnismäßig aufwendig. Er wird als eine Funktion des Alters und der Grundfläche ergänzt, häufig durch Ertragstafeln. Grundsätzlich ist eine konsistente Schätzung auch mit Datenergänzung möglich [u.a. @mandallaz2013regression]. Insbesondere sehr allgemeine Modelle, wie Ertragstafeln,
+
+- **unterschätzen** extrem **große** Zielvariablenausprägungen 
+
+(sog. *heavy tails*) jedoch.
+
+Die durchschnittlichen stehenden Vorräte steigen seit Jahrzehnten tendenziell an [@thunen_institut_bundeswaldinventur_2012; @thunen_institut_bundeswaldinventur_2022]. Umso älter die Ertragstafeln also sind, desto mehr basieren sie noch auf Wäldern, die durchschnittlich deutlich niedriger bevorratet waren als unsere heutigen Wälder. In der Folge 
+
+- **unterschätzen** sie selbst **durchschnittliche** stehende Vorräte [@vongadow2005forsteinrichtung, p.43-44].
+:::
+Insgesamt tendieren alle Arbeitsschritte eher zu einer Unterschätzung der stehenden Vorräte und verstärken die Tendenz zu unterschätzten stehenden Vorräten dadurch sukzessive.
+:::
+
+::: {.callout-warning collapse="true"}
+##  Zwischenfazit
+
+Zusammenfassend
+
+- ist die **Vorratsunterschätzung** als
+
+einer der relevantesten Kritikpunkte der Praxis in der mittelfristigen Planung in erster Linie eine Folge von 
+
+- **unpassenden Datenergänzungsmodellen**.
+
+Moderne Methoden der 
+
+- **Statistik** und der **künstlichen Intelligenz** zeigen hier große Potenziale, diese Schwäche der Forstplanung mit verhältnismäßigem Aufwand zu eliminieren sowie des Weiteren
+
+- **Risikoabschätzung** und
+
+- **Regionalisierung** weiterer Messvariablen auf der Bestandesebene zu ermöglichen. 
+:::

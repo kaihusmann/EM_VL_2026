@@ -1,9 +1,47 @@
-# Kommen wir zurück zur Arbeitshypothese
+# Diskussion
 
-Haben Sie Ihre Meinung geändert? hier kommt noch Mal die Umfrage des ersten Kapitel. Bitte beantworten Sie jetzt die zweite Frage.
+- *Wo können moderne Methoden der Statistik und der künstlichen Intelligenz sinnvoll **ergänzen?***
+
+Die Antwort ist
+
+- **überall**. Die *Revolution* in der Forstwirtschaft hat begonnen und war überfällig.
+
+*Aber werden hochwertige, statistische abgesicherte Inventuren dadurch abgelöst oder ergänzt?*
+
+- Ich gehe **nicht** davon aus, dass das in den kommenden 20 Jahren der Fall sein wird.
+
+Nach meiner Einschätzung zeichnet die Forstbranche insbesondere dadurch aus, dass sie **genau verstehen** will, statt nur genau **genau zu schätzen**. Hierzu sind meiner Ansicht nach auch zukünftig noch terrestrische Stichproben und statistische Inferenzmethoden nötig.
+
+Haben Sie Ihre **Meinung zur Ausgangshypothese** geändert? hier kommt noch Mal die Umfrage des ersten Kapitel. Bitte beantworten Sie jetzt **die zweite**
+(untere) Frage.
+
+Heute sind Winkelzählproben und feste Probekreise wichtiger Bestandteil von forstlichen Inventurverfahren. Zur Quantifizierung entscheidungsrelevanter Variablen für die Forstplanung werden sie auch in 20 Jahren noch unverzichtbar sein.
 
 <iframe src="https://kaihusmann.shinyapps.io/Hypothesen/" width="100%" height="600px" frameborder="0"></iframe>
 
-## Diskussion
+## Ausblick
 
-- Welchen Stellenwert werden terrestrische Aufnahmen, wie Winkelzählproben und feste Probekreise in Zukunft haben?
+::: {.callout-tip collapse = true}
+# Mögliche Folgeveranstaltung in dieser Veranstaltungsreihe
+|Thema|Lernziel|
+|----|-----|
+|Kausaldiagramme|Reduktion eines Entscheidungsproblems|
+|Population vs. Stichprobe|Zielsetzung und Inventurdesign|
+|Korrelation vs. Kausalität|Schätzmodell oder Verständnismodell|
+|Frequentistische Statistik vs. Bayesianische Statistik vs. Mashine Learning in R|Praktizierte Unterschiede der Philosophien|
+
+**Prüfungsleistung**: Hackathon
+
+**Betaphase**: Arcana Chatbot für das Lehrmodul
+:::
+
+::: {.callout-caution}
+# Hausaufgabe
+
+Bitte beantworten Sie bis zur nächsten Veranstaltung die folgende Frage:
+
+1. Sie arbeiten im Forstplanungsamt. Forsteinrichter A stellt Ihnen das Betriebswerk für ein Forstamt vor. Ein Vergleich mit dem vorherigen Betriebswerk von Forsteinrichterin B zeigt eine unrealistische Abweichung der stehenden Vorräte.
+
+Welche Fragen würden Sie Forsteinrichter A stellen?
+:::
+

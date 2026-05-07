@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.6.42">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>2&nbsp; Statistik – *Waldinventur und forstliche Planung*</title>
+<title>2&nbsp; Inventurstatistik der Winkelzählprobe und fester Probekreise – *Waldinventur und forstliche Planung*</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -52,17 +52,15 @@ div.csl-indent {
 <meta name="quarto:offset" content="./">
 <link href="./bias.html" rel="next">
 <link href="./intro.html" rel="prev">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2aadc1c7d53f0a00d26151b242c214a9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -105,7 +103,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+      if (mathElements[i].tagName == "SPAN") {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -122,9 +120,11 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="webex.css">
+<link rel="stylesheet" href="print.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -133,7 +133,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./stat.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Statistik</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./stat.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inventurstatistik der Winkelzählprobe und fester Probekreise</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
@@ -146,9 +146,7 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
-      <a href="./index.html" class="sidebar-logo-link">
-      </a>
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./"><em>Waldinventur und forstliche Planung</em></a> 
     </div>
@@ -175,7 +173,7 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./stat.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Statistik</span></span></a>
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inventurstatistik der Winkelzählprobe und fester Probekreise</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -187,13 +185,13 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./methods.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Moderne Methoden als Alternative zur Ertragstafel</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Moderne Methoden als Alternative und Ergänzung zu den Inventurverfahren</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./diskussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Kommen wir zurück zur Arbeitshypothese</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Diskussion</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -207,21 +205,15 @@ window.Quarto = {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Inhaltsverzeichnis</h2>
-   
-  <ul>
-  <li><a href="#inventurstatistik" id="toc-inventurstatistik" class="nav-link active" data-scroll-target="#inventurstatistik"><span class="header-section-number">2.1</span> Inventurstatistik</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Statistik</span></h1>
+<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Inventurstatistik der Winkelzählprobe und fester Probekreise</span></h1>
 </div>
 
 
@@ -238,17 +230,21 @@ window.Quarto = {
 </header>
 
 
-<p>Damit verlassen wir die subjektive, normative Ebene der Zielsetzung einer Forstplanung und widmen uns der <strong>objektiven Schätzung</strong> der <em>Bestandesgrundfläche</em> <span class="math inline">\(G\)</span> [m<span class="math inline">\(^2\)</span>/ha] und <em>stehender Holzvorrat</em> <span class="math inline">\(V\)</span> [m<span class="math inline">\(^3\)</span>] als zwei der relevantesten <strong>Variablen</strong> für die mittelfristige Forstplanung.</p>
-<section id="inventurstatistik" class="level2" data-number="2.1">
-<h2 data-number="2.1" class="anchored" data-anchor-id="inventurstatistik"><span class="header-section-number">2.1</span> Inventurstatistik</h2>
-<p>Bevor die Synergien zwischen den beiden den wichtigsten Schätzmethoden für die Forstplanung aufgedeckt werden können, werden diese zunächst einzeln vorgestellt.</p>
+<p><em>Was verbindet und unterscheidet diese beiden Verfahren?</em></p>
+<p>Um zu verstehen, wo potenzielle Schnitstellen für Syergiepotenziale liegen, sehen wir uns die statistischen Eigenschaften im Detail an. Wir verlassen damit die subjektive (normative) Ebene der Zielsetzung einer Forstplanung und widmen uns nun der <strong>objektiven Schätzung</strong> der</p>
+<ul>
+<li><em>Bestandesgrundfläche</em> <span class="math inline">\(G\)</span> [m<span class="math inline">\(^2\)</span>/ha] und</li>
+<li>des <em>stehenden Holzvorrats</em> <span class="math inline">\(V\)</span> [m<span class="math inline">\(^3\)</span>]</li>
+</ul>
+<p>als zwei der relevantesten <strong>Variablen</strong> für die mittelfristige Forstplanung.</p>
+<p>Bevor die Synergien zwischen den beiden wichtigsten Schätzmethoden für die Forstplanung aufgedeckt werden können, werden diese zunächst einzeln vorgestellt.</p>
 <div class="callout callout-style-default callout-caution callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Vorsicht</span>Expertenteamphase, Bearbeitungszeit: 10 Minuten.
+Expertenteamphase, Bearbeitungszeit: 3 Minuten.
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -256,74 +252,82 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Team <em>Konsistenter Schätzer</em>
+Team <em>Konsistenter Schätzer</em>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>In der Veröffentlichung von <span class="citation" data-cites="horvitz1952generalization">Horvitz und Thompson (<a href="references.html#ref-horvitz1952generalization" role="doc-biblioref">1952</a>)</span> werden viele Grundlagen für die forstliche Stichprobeninventur gelegt und zusammengefasst. Deswegen werden forstliche Inventur-Hochrechnungsformeln (Schätzern) auch oft Horvitz-Thompson-Schätzer genannt. In der modernen Schreibweise von <span class="citation" data-cites="gregoireSamplingStrategiesNatural2008">Gregoire und Valentine (<a href="references.html#ref-gregoireSamplingStrategiesNatural2008" role="doc-biblioref">2008, 255</a>)</span>, lautet dieser <em>generalisierte Schätzer für stratifizierte Stichproben</em></p>
+<p>In der Veröffentlichung von <span class="citation" data-cites="horvitz1952generalization">Horvitz und Thompson (<a href="references.html#ref-horvitz1952generalization" role="doc-biblioref">1952</a>)</span> werden viele Grundlagen für die forstliche Stichprobeninventur gelegt und zusammengefasst. Deswegen werden viele forstliche Inventur-Hochrechnungsformeln (Schätzer), welche diese Anforderungen erfüllen, auch oft Horvitz-Thompson-Schätzer genannt. In der modernen Schreibweise von <span class="citation" data-cites="gregoireSamplingStrategiesNatural2008">Gregoire und Valentine (<a href="references.html#ref-gregoireSamplingStrategiesNatural2008" role="doc-biblioref">2008, 255</a>)</span> lautet ihr <em>generalisierter Schätzer für stratifizierte Stichproben</em></p>
 <p><span class="math display">\[
 \begin{equation}
 \hat{\tau}=\frac{1}{m} \sum_{s=1}^{m}  \sum_{\mathcal{U}_k \in {\mathbb{P}}_s} \frac{y_k}{b_k}
 \end{equation}
-\]</span> Verwenden Sie die Auszüge aus der Originalveröffentlichung von <span class="citation" data-cites="horvitz1952generalization">Horvitz und Thompson (<a href="references.html#ref-horvitz1952generalization" role="doc-biblioref">1952</a>)</span>, (https://www.stat.cmu.edu/~brian/905-2008/papers/Horvitz-Thompson-1952-jasa.pdf) um zu vervollständigen. Der Horvitz-Thompson-Schätzer enthält folgende Elemente:</p>
+\]</span> Der Horvitz-Thompson-Schätzer enthält folgende Elemente. Vervollständigen Sie die Elemente in Ihrem Team.</p>
 <ul>
-<li><span class="math inline">\(\hat{\tau}\)</span> ist die Schätzung für die gewünschte Variable (in der entsprechenden Einheit der Variablen)</li>
-<li><span class="math inline">\(m\)</span> ist die Anzahl der Stichproben in der Flächeneinheit</li>
+<li><span class="math inline">\(\hat{\tau}\)</span> ist die Schätzung für die gewünschte Variable</li>
+<li><span class="math inline">\(m\)</span> ist die Anzahl der Stichprobenpunkte in der Flächeneinheit</li>
 <li><span class="math inline">\(\mathcal{U}_k \in {\mathbb{P}}_s\)</span> ist die Menge der erhobenen Bäume in Stichprobe <span class="math inline">\(s\)</span></li>
-<li><span class="math inline">\(k\)</span> ist <select class="webex-select"><option value="blank"></option><option value="">der Index für die Stichprobenpunkte</option><option value="answer">der Index für die Bäume</option><option value="">die Proportionalitätskonstante</option></select></li>
-<li><span class="math inline">\(y_k\)</span> ist <select class="webex-select"><option value="blank"></option><option value="">die Erhebungswahrscheinlichkeit</option><option value="answer">die Messung der Zielvariablen</option></select> <select class="webex-select"><option value="blank"></option><option value="answer">des Baums k</option><option value="">des Stichprobenpunkts k</option><option value="">für die Regionalisierung</option></select></li>
-<li><span class="math inline">\(b_k\)</span> ist <select class="webex-select"><option value="blank"></option><option value="answer">die Erhebungswahrscheinlichkeit</option><option value="">die Messung der Zielvariablen</option></select> <select class="webex-select"><option value="blank"></option><option value="">des Baum k</option><option value="answer">des Stichprobenpunktes k</option><option value="">der Konstanten k</option></select></li>
+<li><span class="math inline">\(k\)</span> ist <select class="webex-select"><option value="blank"></option><option value="answer">der Index der Bäume</option><option value="">die Proportionalitätskonstante</option><option value="">der Index der Stichprobenpunkte</option></select></li>
+<li><span class="math inline">\(y_k\)</span> ist <select class="webex-select"><option value="blank"></option><option value="answer">die Messung der Zielvariablen</option><option value="">die Erhebungswahrscheinlichkeit</option></select> <select class="webex-select"><option value="blank"></option><option value="answer">des Baums k</option><option value="">des Stichprobenpunkts k</option><option value="">die Regionalisierung</option></select></li>
+<li><span class="math inline">\(b_k\)</span> ist <select class="webex-select"><option value="blank"></option><option value="answer">die Erhebungswahrscheinlichkeit</option><option value="">die Messung der Zielvariablen</option></select> <select class="webex-select"><option value="blank"></option><option value="answer">des Baums k</option><option value="">des Stichprobenpunkts k</option><option value="">der Konstanten k</option></select></li>
 </ul>
-<p>Was zeichnet einen konsistenten Schätzer also aus? Überlegen Sie in Ihrem Team, welche Eigenschaften dieser von Horwitz und Thompson vorgestellte generelle Schätzer hat.</p>
-<p>Der Horvitz-Thompson-Schätzer ist konsistent. Das heißt er ist grundsätzlich geeignet, den Wahren Wert von kontinuierlichen Variablen in einer Grundgesamtheit <select class="webex-select"><option value="blank"></option><option value="answer">Verzerrungsfrei (unbiased)</option><option value="">genau (unbiased)</option><option value="">effizient</option></select> zu schätzen, sofern von den Bäumen <select class="webex-select"><option value="blank"></option><option value="">der Grundgesamtheit</option><option value="answer">der Stichprobe</option></select> <select class="webex-select"><option value="blank"></option><option value="">die Koordinaten bekannt</option><option value="answer">die Zielvariable und die Erhebungswahrscheinlichkeit bekannt</option><option value="answer">die Erhebungswahrscheinlichkeiten gleich</option></select> sind und die Auswahl der Stichprobenpunkte <select class="webex-select"><option value="blank"></option><option value="answer">zufällig oder systematisch</option><option value="">systematisch</option><option value="">zufällig</option><option value="">an repräsentativen Stellen</option></select> erfolgt.</p>
-<p>Horvitz-Thompson liefern auch einen generellen Schätzer für die Schätzung der Varianz. Er lautet</p>
+<p>Horvitz und Thompson liefern den Beweis, dass Schätzer mit diesen Eigenschaften kontinuierliche Zielvariablen in einer Population unverzerrt schätzen, sofern die Stichprobenpunktauswahl zufällig oder anhand eines systematischen Rasters erfolgt. Das heißt, alle Stichprobenpunktschätzungen schwanken um den wahren Wert der Population.</p>
+<p>Was zeichnet einen konsistenten Schätzer also aus? Fassen Sie in Ihrem Team zusammen, welche Eigenschaften ein Schätzer erfüllen muss, um konsistent zu sein.</p>
+<p>Bei einem konsistenten Schätzer sind von jedem Baum <select class="webex-select"><option value="blank"></option><option value="answer">der Stichprobe</option><option value="">der Region</option><option value="">der Grundgesamtheit</option></select></p>
+<ul>
+<li>die Zielvariable bekannt und</li>
+<li>die <select class="webex-select"><option value="blank"></option><option value="">Geokoordinate bekannt</option><option value="answer">Erhebungswahrscheinlichkeit bekannt</option><option value="answer">Erhebungswahrscheinlichkeit gleich</option></select>.</li>
+</ul>
+<p>Horvitz und Thompson leiten aus den Schätzereigenschaften einen Schätzer der Varianz ab. Er lautet</p>
 <p><span class="math display">\[
 \hat{v}=\frac{1}{m(m-1)} \sum_{s=1}^{m} (\hat{\tau}_{s} - \hat{\tau})^2
 \]</span></p>
-<p>Wobei <span class="math inline">\(\hat{\tau}_s\)</span> die Schätzung auf der Stichprobenpunktebene ist. Aus dem Varianzschätzer folgt, dass bei einen konsistenten Schätzer <select class="webex-select"><option value="blank"></option><option value="">die Varianzschätzung nicht möglich ist.</option><option value="answer">die Präzision mit der Anzahl der Inventurpunkte m zunimmt</option><option value="">m Stichprobenpunkte hinreichend genau sind.</option></select></p>
+<p>wobei <span class="math inline">\(\hat{\tau}_s\)</span> die Schätzung auf der Stichprobenpunktebene ist. Aus dem Varianzschätzer folgt, dass bei einem konsistenten Schätzer <select class="webex-select"><option value="blank"></option><option value="">die Varianzschätzung nicht möglich ist.</option><option value="answer">die Präzision mit der Anzahl der Inventurpunkte zunimmt</option><option value="">m Stichprobenpunkte hinreichend genau sind.</option></select></p>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Team <em>Winkelzählprobe</em>
+Team <em>Winkelzählprobe</em>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Die Winkelzählprobe nach Bitterlich (1948) ist laut <span class="citation" data-cites="horvitz1952generalization">Horvitz und Thompson (<a href="references.html#ref-horvitz1952generalization" role="doc-biblioref">1952</a>, p.&nbsp;247)</span> ein ausgeklügeltes Stichprobenverfahren für präzise und schnelle Schätzungen der wichtigsten Information in Waldbeständen, bei dem automatisch zwischen Präzision und Messaufwand abgewogen wird. Bei der Winkelzählprobe verfügt jeder Baum <span class="math inline">\(k\)</span> über eine Einschlussfläche, die von seinem BHD <span class="math inline">\(d_k\)</span> und dem Zählfaktor <span class="math inline">\(\alpha\)</span> abhängt, als</p>
+<p>Die Winkelzählprobe nach <span class="citation" data-cites="bitterlich1952winkelzahlprobe">Bitterlich (<a href="references.html#ref-bitterlich1952winkelzahlprobe" role="doc-biblioref">1952</a>)</span> ist laut <span class="citation" data-cites="horvitz1952generalization">Horvitz und Thompson (<a href="references.html#ref-horvitz1952generalization" role="doc-biblioref">1952</a>, p.&nbsp;247)</span> ein ausgeklügeltes Stichprobenverfahren für präzise und schnelle Schätzungen der wichtigsten Information in Waldbeständen, bei dem automatisch zwischen Präzision und Messaufwand abgewogen wird. Bei der Winkelzählprobe verfügt jeder Baum <span class="math inline">\(k\)</span> über eine Einschlussfläche <span class="math inline">\(a_k\)</span>, die von seinem BHD <span class="math inline">\(d_k\)</span> und einer konstanten <span class="math inline">\(\alpha\)</span> abhängt, als</p>
 <p><span class="math display">\[
-R_k=\alpha\frac{d_k}{2}
-\]</span> Wird der Stichprobenpunkt von dieser Fläche umschlossen, so wird dieser Baum Teil der Stichprobe. In der Praxis wird durch optische Messgeräte (Spiegelrelaskop, Winkelprisma etc.) festgelegt, ob die umschließende Fläche eines Baums bis zu der Messpunkt reicht. Es folgt, dass jeder Baum der Stichprobe <select class="webex-select"><option value="blank"></option><option value="answer">eine Erhebungswahrscheinlichkeit hat.</option><option value="">keine Erhebungswahrscheinlichkeit hat.</option><option value="">nur sehr starke Bäume erhoben werden.</option></select></p>
-<p>Es folgt, dass bei der Winkelzählprobe ist, dass die Grundfläche die umschließende Fläche definiert gleichzeitig auch eine Zielvariable ist.</p>
+a_k=\pi\left(\alpha\frac{d_k}{2}\right)^2
+\]</span> Wird der Stichprobenpunkt von dieser Fläche umschlossen, so wird dieser Baum Teil der Stichprobe. In der Praxis wird durch optische Messgeräte (Spiegelrelaskop, Winkelprisma etc.) festgelegt, ob die umschließende Fläche eines Baums bis zu dem Messpunkt reicht. Die Konstante <span class="math inline">\(\alpha\)</span> hängt von der Beschaffenheit des optischen Messgeräts ab (Zählfaktor). Es folgt, dass jeder Baum, der in die Stichprobe gelangt, <select class="webex-select"><option value="blank"></option><option value="">sehr dick sein muss.</option><option value="answer">eine Erhebungswahrscheinlichkeit hat.</option><option value="">keine Erhebungswahrscheinlichkeit hat.</option></select></p>
+<p>Das Geniale bei der Winkelzählprobe ist, dass sie die Bestandesgrundfläche auch konsistent schätzt, wenn die umschließende Fläche nicht gemessen ist. Es genügt, dass die umschließende Fläche existiert.</p>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Team <em>Fester Probekreis</em>
+Team <em>Probekreis</em>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>In festen Probekreisen wird eine kreisförmige Fläche um den Stichprobenmittelpunkt festgelegt. Innerhalb dieser Fläche werden alle Bäume erhoben. Daraus folgt, dass alle Bäume der Stichprobe <select class="webex-select"><option value="blank"></option><option value="answer">die selben</option><option value="">keine</option><option value="">unterschiedliche</option></select> Erhebungswahrscheinlichkeiten haben.</p>
+<p>Im Falle fester Probekreise mit gleichem Durchmesser wird eine kreisförmige Fläche um den Stichprobenmittelpunkt festgelegt <span class="citation" data-cites="gregoireSamplingStrategiesNatural2008">(<a href="references.html#ref-gregoireSamplingStrategiesNatural2008" role="doc-biblioref">Gregoire und Valentine 2008</a>, p.&nbsp;215)</span>. Innerhalb dieser Fläche</p>
+<p><span class="math display">\[
+a=\pi r^2
+\]</span> werden alle Bäume erhoben (in der Praxis häufig ab der Derbholzschwelle). Daraus folgt, dass alle Bäume der Stichprobe <select class="webex-select"><option value="blank"></option><option value="">keine</option><option value="">unterschiedliche</option><option value="answer">die selben</option></select> Erhebungswahrscheinlichkeiten haben.</p>
 </div>
 </div>
 </div>
@@ -333,53 +337,75 @@ R_k=\alpha\frac{d_k}{2}
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Vorsicht</span>Stammteamphase, Bearbeitungszeit: 10 Minuten.
+Stammteamphase, Bearbeitungszeit: 4 Minuten.
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Bitte finden Sie sich zu drei neuen, wieder etwa gleichgroßen Teams zusammen. Achten Sie darauf, dass mindestens ein*e Expert*in je Thema in jedem neu entstandenen Stammteam vertreten ist. Jedes Stammteam bearbeitet bitte den folgenden Block:</p>
+<p>Bitte finden Sie sich zu drei neuen, wieder etwa gleichgroßen Teams zusammen. Achten Sie darauf, dass mindestens ein*e Expert*in für jedes Thema in jedem neu entstandenen Stammteam vertreten ist. Alle Stammteams bearbeiten bitte den folgenden Block:</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Konsistenz der Schätzer
+Konsistenz von festen Probekreisen und Winkelzählproben
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Bitte diskutieren Sie im Stammteam.</p>
-<div id="radio_OUQEJMJZBE" class="webex-radiogroup">
-<label><input type="radio" autocomplete="off" name="radio_OUQEJMJZBE" value="answer"> <span><strong>Ja</strong>, der Schätzer für <strong>feste Probekreise</strong> ist ein konsistenter Schätzer für die <strong>Bestandesgrundfläche</strong>, weil die</span></label><label><input type="radio" autocomplete="off" name="radio_OUQEJMJZBE" value=""> <span><strong>Nein</strong>, der Schätzer für <strong>feste Probekreise</strong> ist kein konsistenter Schätzer für die <strong>Bestandesgrundfläche</strong>, weil die</span></label>
+<p>Diskutieren Sie im Team, welche Variable mit welchem Inventurverfahren konsistent geschätzt werden kann.</p>
+<div id="radio_WTKQRUUKYN" class="webex-radiogroup">
+<label><input type="radio" autocomplete="off" name="radio_WTKQRUUKYN" value="answer"> <span><strong>Ja</strong>, <strong>feste Probekreisinventuren</strong> schätzen die <strong>Bestandesgrundfläche</strong> konsistent, weil</span></label><label><input type="radio" autocomplete="off" name="radio_WTKQRUUKYN" value=""> <span><strong>Nein</strong>, <strong>feste Probekreisinventuren</strong> schätzen die <strong>Bestandesgrundfläche</strong> nicht konsistent, weil</span></label>
 </div>
 <ul>
-<li>Erhebungswahrscheinlichkeit <select class="webex-select"><option value="blank"></option><option value="answer">jedes Baumes bekannt ist</option><option value="">jedes Baumes gleich ist</option><option value="">jedes Baumes unbekannt ist</option></select> und weil</li>
-<li>die Kreisfläche als Zielvariable auf Einzelbaumebene <select class="webex-select"><option value="blank"></option><option value="answer">jedes Baumes bekannt ist</option><option value="">jedes Baumes gleich ist</option><option value="">jedes Baumes unbekannt ist</option></select></li>
+<li>die Erhebungswahrscheinlichkeit jedes Baumes <select class="webex-select"><option value="blank"></option><option value="answer">bekannt</option><option value="">gleich</option><option value="">unbekannt</option></select> ist und weil</li>
+<li>die Zielvariable jedes Baumes <select class="webex-select"><option value="blank"></option><option value="answer">messbar</option><option value="">gleich</option><option value="">unbekannt</option></select> ist.</li>
 </ul>
-<div id="radio_TFGWYVHWTS" class="webex-radiogroup">
-<label><input type="radio" autocomplete="off" name="radio_TFGWYVHWTS" value="answer"> <span><strong>Ja</strong>, der Schätzer für <strong>feste Probekreise</strong> ist ein konsistenter Schätzer für den <strong>stehenden Vorrat</strong>, weil die</span></label><label><input type="radio" autocomplete="off" name="radio_TFGWYVHWTS" value=""> <span><strong>Nein</strong>, der Schätzer für <strong>feste Probekreise</strong> ist kein konsistenter Schätzer für den <strong>stehenden Vorrat</strong>, weil die</span></label>
+<div id="radio_ZMRICZCFLA" class="webex-radiogroup">
+<label><input type="radio" autocomplete="off" name="radio_ZMRICZCFLA" value="answer"> <span><strong>Ja</strong>, <strong>feste Probekreisinventuren</strong> schätzen den <strong>stehenden Vorrat</strong> konsistent, weil</span></label><label><input type="radio" autocomplete="off" name="radio_ZMRICZCFLA" value=""> <span><strong>Nein</strong>, <strong>feste Probekreisinventuren</strong> schätzen den <strong>stehenden Vorrat</strong> nicht konsistent, weil</span></label>
 </div>
 <ul>
-<li>Erhebungswahrscheinlichkeit <select class="webex-select"><option value="blank"></option><option value="answer">jedes Baumes bekannt ist</option><option value="">jedes Baumes gleich ist</option><option value="">jedes Baumes unbekannt ist</option></select> und weil die</li>
-<li>Kreisfläche als Zielvariable auf Einzelbaumebene <select class="webex-select"><option value="blank"></option><option value="answer">jedes Baumes bekannt ist</option><option value="">jedes Baumes gleich ist</option><option value="">jedes Baumes unbekannt ist</option></select>.</li>
+<li>die Erhebungswahrscheinlichkeit jedes Baumes <select class="webex-select"><option value="blank"></option><option value="answer">bekannt</option><option value="">gleich</option><option value="">unbekannt</option></select> ist und weil</li>
+<li>die Zielvariable jedes Baumes <select class="webex-select"><option value="blank"></option><option value="answer">messbar</option><option value="">gleich</option><option value="">unbekannt</option></select> ist.</li>
 </ul>
-<div id="radio_ULLCFNGQQD" class="webex-radiogroup">
-<label><input type="radio" autocomplete="off" name="radio_ULLCFNGQQD" value="answer"> <span><strong>Ja</strong>, der Schätzer für die <strong>Winkelzählprobe</strong> ist ein konsistenter Schätzer für die <strong>Bestandesgrundfläche</strong>, weil die</span></label><label><input type="radio" autocomplete="off" name="radio_ULLCFNGQQD" value=""> <span><strong>Nein</strong>, der Schätzer für die <strong>Winkelzählprobe</strong> ist kein konsistenter Schätzer für die <strong>Bestandesgrundfläche</strong>, weil die</span></label>
+<div id="radio_OHAURQCNQD" class="webex-radiogroup">
+<label><input type="radio" autocomplete="off" name="radio_OHAURQCNQD" value="answer"> <span><strong>Ja</strong>, <strong>Winkelzählprobeninventuren</strong> schätzen die <strong>Bestandesgrundfläche</strong> konsistent, weil</span></label><label><input type="radio" autocomplete="off" name="radio_OHAURQCNQD" value=""> <span><strong>Nein</strong>, <strong>Winkelzählprobeninventuren</strong> schätzen die <strong>Bestandesgrundfläche</strong> nicht konsistent, weil</span></label>
 </div>
 <ul>
-<li>Erhebungswahrscheinlichkeit <select class="webex-select"><option value="blank"></option><option value="answer">jedes Baumes bekannt ist</option><option value="">jedes Baumes gleich ist</option><option value="">jedes Baumes unbekannt ist</option></select> und weil</li>
-<li>die Kreisfläche als Zielvariable auf Einzelbaumebene <select class="webex-select"><option value="blank"></option><option value="answer">jedes Baumes bekannt ist</option><option value="">jedes Baumes gleich ist</option><option value="">jedes Baumes unbekannt ist</option></select></li>
+<li>die Erhebungswahrscheinlichkeit jedes Baumes <select class="webex-select"><option value="blank"></option><option value="answer">existent</option><option value="">gleich</option><option value="">unbekannt</option></select> ist und weil</li>
+<li>die Zielvariable jedes Baumes <select class="webex-select"><option value="blank"></option><option value="answer">existent</option><option value="">gleich</option><option value="">unbekannt</option></select> ist.</li>
 </ul>
-<div id="radio_OIPRFKUITR" class="webex-radiogroup">
-<label><input type="radio" autocomplete="off" name="radio_OIPRFKUITR" value="answer"> <span><strong>Ja</strong>, der Schätzer für die <strong>Winkelzählprobe</strong> ist ein konsistenter Schätzer für den <strong>stehenden Vorrat</strong>, weil die</span></label><label><input type="radio" autocomplete="off" name="radio_OIPRFKUITR" value=""> <span><strong>Nein</strong>, der Schätzer für die <strong>Winkelzählprobe</strong> ist kein konsistenter Schätzer für den <strong>stehenden Vorrat</strong>, weil die</span></label>
+<div id="radio_RHFAGSYMAC" class="webex-radiogroup">
+<label><input type="radio" autocomplete="off" name="radio_RHFAGSYMAC" value="answer"> <span><strong>Ja</strong>, <strong>Winkelzählprobeninventuren</strong> schätzen den <strong>stehenden Vorrat</strong> konsistent, weil</span></label><label><input type="radio" autocomplete="off" name="radio_RHFAGSYMAC" value=""> <span><strong>Nein</strong>, <strong>Winkelzählprobeninventuren</strong> schätzen den <strong>stehenden Vorrat</strong> nicht konsistent, weil</span></label>
 </div>
 <ul>
-<li>Erhebungswahrscheinlichkeit <select class="webex-select"><option value="blank"></option><option value="answer">jedes Baumes bekannt ist</option><option value="">jedes Baumes gleich ist</option><option value="">jedes Baumes unbekannt ist</option></select> und weil die</li>
-<li>Kreisfläche als Zielvariable auf Einzelbaumebene <select class="webex-select"><option value="blank"></option><option value="answer">jedes Baumes bekannt ist</option><option value="">jedes Baumes gleich ist</option><option value="">jedes Baumes unbekannt ist</option></select>.</li>
+<li>die Erhebungswahrscheinlichkeit jedes Baumes <select class="webex-select"><option value="blank"></option><option value="answer">bekannt</option><option value="">gleich</option><option value="">unbekannt</option></select> ist und weil</li>
+<li>die Zielvariable jedes Baumes <select class="webex-select"><option value="blank"></option><option value="answer">messbar</option><option value="">gleich</option><option value="">unbekannt</option></select> ist.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Zwischenfazit
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Zusammengefasst lässt sich sagen, dass</p>
+<ul>
+<li><p>die beiden relevantesten Inventuren für die Forstplanung für beide Variablen <strong>konsistent</strong> sind und dass</p></li>
+<li><p>die Schätzung der <strong>Bestandesgrundfläche</strong> mit der <strong>Winkelzählprobe</strong> sehr <strong>wenig Messaufwand</strong> erfordert.</p></li>
+<li><p>Potenziell bieten sie also jeweils eine <strong>verlässliche Datenquelle</strong> für die Forstplanung.</p></li>
+<li><p>Durch den Zusammenhang von Messwiederholungen und Präzision kann der Aufwand von Inventuren potenziell an die <strong>erforderliche Genauigkeit</strong> der planerischen Fragestellung angepasst werden.</p></li>
 </ul>
 </div>
 </div>
@@ -387,6 +413,9 @@ R_k=\alpha\frac{d_k}{2}
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-bitterlich1952winkelzahlprobe" class="csl-entry" role="listitem">
+Bitterlich, WALTER. 1952. <span>„Die Winkelz<span>ä</span>hlprobe: Ein optisches Me<span>ß</span>verfahren zur raschen Aufnahme besonders gearteter Probefl<span>ä</span>chen f<span>ü</span>r die Bestimmung der Kreisfl<span>ä</span>chen pro Hektar an stehenden Waldbest<span>ä</span>nden“</span>. <em>Forstwissenschaftliches Centralblatt</em> 71 (7): 215–25.
+</div>
 <div id="ref-gregoireSamplingStrategiesNatural2008" class="csl-entry" role="listitem">
 Gregoire, Timothy G., und Harry T. Valentine. 2008. <em>Sampling Strategies for Natural Resources and the Environment</em>. Applied Environmental Statistics. Boca Raton, Fla. [u.a.]: <span>Chapman &amp; Hall, CRC</span>.
 </div>
@@ -394,247 +423,455 @@ Gregoire, Timothy G., und Harry T. Valentine. 2008. <em>Sampling Strategies for 
 Horvitz, Daniel G, und Donovan J Thompson. 1952. <span>„A generalization of sampling without replacement from a finite universe“</span>. <em>Journal of the American statistical Association</em> 47 (260): 663–85.
 </div>
 </div>
-</section>
 
 </main> <!-- /main -->
+<script>
+
+/* update total correct if #webex-total_correct exists */
+update_total_correct = function() {
+  console.log("webex: update total_correct");
+
+  var t = document.getElementsByClassName("webex-total_correct");
+  for (var i = 0; i < t.length; i++) {
+    p = t[i].parentElement;
+    var correct = p.getElementsByClassName("webex-correct").length;
+    var solvemes = p.getElementsByClassName("webex-solveme").length;
+    var radiogroups = p.getElementsByClassName("webex-radiogroup").length;
+    var selects = p.getElementsByClassName("webex-select").length;
+
+    t[i].innerHTML = correct + " of " + (solvemes + radiogroups + selects) + " correct";
+  }
+}
+
+/* webex-solution button toggling function */
+b_func = function() {
+  console.log("webex: toggle hide");
+
+  var cl = this.parentElement.classList;
+  if (cl.contains('open')) {
+    cl.remove("open");
+  } else {
+    cl.add("open");
+  }
+}
+
+/* check answers */
+check_func = function() {
+  console.log("webex: check answers");
+
+  var cl = this.parentElement.classList;
+  if (cl.contains('unchecked')) {
+    cl.remove("unchecked");
+    this.innerHTML = "Hide Answers";
+  } else {
+    cl.add("unchecked");
+    this.innerHTML = "Show Answers";
+  }
+}
+
+/* function for checking solveme answers */
+solveme_func = function(e) {
+  console.log("webex: check solveme");
+
+  var real_answers = JSON.parse(this.dataset.answer);
+  var my_answer = this.value;
+  var cl = this.classList;
+  if (cl.contains("ignorecase")) {
+    my_answer = my_answer.toLowerCase();
+  }
+  if (cl.contains("nospaces")) {
+    my_answer = my_answer.replace(/ /g, "")
+  }
+
+  if (my_answer == "") {
+    cl.remove("webex-correct");
+    cl.remove("webex-incorrect");
+  } else if (real_answers.includes(my_answer)) {
+    cl.add("webex-correct");
+    cl.remove("webex-incorrect");
+  } else {
+    cl.add("webex-incorrect");
+    cl.remove("webex-correct");
+  }
+
+  // match numeric answers within a specified tolerance
+  if(this.dataset.tol > 0){
+    var tol = JSON.parse(this.dataset.tol);
+    var matches = real_answers.map(x => Math.abs(x - my_answer) < tol)
+    if (matches.reduce((a, b) => a + b, 0) > 0) {
+      cl.add("webex-correct");
+    } else {
+      cl.remove("webex-correct");
+    }
+  }
+
+  // added regex bit
+  if (cl.contains("regex")){
+    answer_regex = RegExp(real_answers.join("|"))
+    if (answer_regex.test(my_answer)) {
+      cl.add("webex-correct");
+    }
+  }
+
+  update_total_correct();
+}
+
+/* function for checking select answers */
+select_func = function(e) {
+  console.log("webex: check select");
+
+  var cl = this.classList
+
+  /* add style */
+  cl.remove("webex-incorrect");
+  cl.remove("webex-correct");
+  if (this.value == "answer") {
+    cl.add("webex-correct");
+  } else if (this.value != "blank") {
+    cl.add("webex-incorrect");
+  }
+
+  update_total_correct();
+}
+
+/* function for checking radiogroups answers */
+radiogroups_func = function(e) {
+  console.log("webex: check radiogroups");
+
+  var checked_button = document.querySelector('input[name=' + this.id + ']:checked');
+  var cl = checked_button.parentElement.classList;
+  var labels = checked_button.parentElement.parentElement.children;
+
+  /* get rid of styles */
+  for (i = 0; i < labels.length; i++) {
+    labels[i].classList.remove("webex-incorrect");
+    labels[i].classList.remove("webex-correct");
+  }
+
+  /* add style */
+  if (checked_button.value == "answer") {
+    cl.add("webex-correct");
+  } else {
+    cl.add("webex-incorrect");
+  }
+
+  update_total_correct();
+}
+
+window.onload = function() {
+  console.log("webex onload");
+  /* set up solution buttons */
+  var buttons = document.getElementsByTagName("button");
+
+  for (var i = 0; i < buttons.length; i++) {
+    if (buttons[i].parentElement.classList.contains('webex-solution')) {
+      buttons[i].onclick = b_func;
+    }
+  }
+
+  var check_sections = document.getElementsByClassName("webex-check");
+  console.log("check:", check_sections.length);
+  for (var i = 0; i < check_sections.length; i++) {
+    check_sections[i].classList.add("unchecked");
+
+    let btn = document.createElement("button");
+    btn.innerHTML = "Show Answers";
+    btn.classList.add("webex-check-button");
+    btn.onclick = check_func;
+    check_sections[i].appendChild(btn);
+
+    let spn = document.createElement("span");
+    spn.classList.add("webex-total_correct");
+    check_sections[i].appendChild(spn);
+  }
+
+  /* set up webex-solveme inputs */
+  var solveme = document.getElementsByClassName("webex-solveme");
+
+  for (var i = 0; i < solveme.length; i++) {
+    /* make sure input boxes don't auto-anything */
+    solveme[i].setAttribute("autocomplete","off");
+    solveme[i].setAttribute("autocorrect", "off");
+    solveme[i].setAttribute("autocapitalize", "off");
+    solveme[i].setAttribute("spellcheck", "false");
+    solveme[i].value = "";
+
+    /* adjust answer for ignorecase or nospaces */
+    var cl = solveme[i].classList;
+    var real_answer = solveme[i].dataset.answer;
+    if (cl.contains("ignorecase")) {
+      real_answer = real_answer.toLowerCase();
+    }
+    if (cl.contains("nospaces")) {
+      real_answer = real_answer.replace(/ /g, "");
+    }
+    solveme[i].dataset.answer = real_answer;
+
+    /* attach checking function */
+    solveme[i].onkeyup = solveme_func;
+    solveme[i].onchange = solveme_func;
+
+    solveme[i].insertAdjacentHTML("afterend", " <span class='webex-icon'></span>")
+  }
+
+  /* set up radiogroups */
+  var radiogroups = document.getElementsByClassName("webex-radiogroup");
+  for (var i = 0; i < radiogroups.length; i++) {
+    radiogroups[i].onchange = radiogroups_func;
+  }
+
+  /* set up selects */
+  var selects = document.getElementsByClassName("webex-select");
+  for (var i = 0; i < selects.length; i++) {
+    selects[i].onchange = select_func;
+    selects[i].insertAdjacentHTML("afterend", " <span class='webex-icon'></span>")
+  }
+
+  update_total_correct();
+}
+
+// Set default value for all select dropdowns
+window.addEventListener("load", function() {
+  var selects = document.getElementsByClassName("webex-select");
+  for (var i = 0; i < selects.length; i++) {
+    // Set first non-blank option as default
+    selects[i].value = selects[i].options[1].value;
+    // Trigger the change event to show feedback
+    selects[i].dispatchEvent(new Event("change"));
+  }
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
-  window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
-    const isCodeAnnotation = (el) => {
-      for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
-          return true;
-        }
-      }
-      return false;
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
     }
-    const onCopySuccess = function(e) {
-      // button target
-      const button = e.trigger;
-      // don't keep focus
-      button.blur();
-      // flash "checked"
-      button.classList.add('code-copy-button-checked');
-      var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Kopiert");
-      let tooltip;
-      if (window.bootstrap) {
-        button.setAttribute("data-bs-toggle", "tooltip");
-        button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Kopiert");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
-            customClass: "code-copy-button-tooltip",
-            offset: [0, -8]});
-        tooltip.show();    
-      }
-      setTimeout(function() {
-        if (tooltip) {
-          tooltip.hide();
-          button.removeAttribute("data-bs-title");
-          button.removeAttribute("data-bs-toggle");
-          button.removeAttribute("data-bs-placement");
-        }
-        button.setAttribute("title", currentTitle);
-        button.classList.remove('code-copy-button-checked');
-      }, 1000);
-      // clear code selection
-      e.clearSelection();
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
     }
-    const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Kopiert");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Kopiert");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
       for (const childEl of codeEl.children) {
         if (isCodeAnnotation(childEl)) {
           childEl.remove();
         }
       }
       return codeEl.innerText;
-    }
-    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
-      text: getTextToCopy
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
     });
-    clipboard.on('success', onCopySuccess);
-    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
-        text: getTextToCopy,
-        container: window.document.getElementById('quarto-embedded-source-code-modal')
-      });
-      clipboardModal.on('success', onCopySuccess);
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
-      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
-      var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
-      var isInternal = (href) => {
-          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
-      }
-      // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
-      for (var i=0; i<links.length; i++) {
-        const link = links[i];
-        if (!isInternal(link.href)) {
-          // undo the damage that might have been done by quarto-nav.js in the case of
-          // links that we want to consider external
-          if (link.dataset.originalHref !== undefined) {
-            link.href = link.dataset.originalHref;
-          }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
         }
       }
-    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-      const config = {
-        allowHTML: true,
-        maxWidth: 500,
-        delay: 100,
-        arrow: false,
-        appendTo: function(el) {
-            return el.parentElement;
-        },
-        interactive: true,
-        interactiveBorder: 10,
-        theme: 'quarto',
-        placement: 'bottom-start',
-      };
-      if (contentFn) {
-        config.content = contentFn;
-      }
-      if (onTriggerFn) {
-        config.onTrigger = onTriggerFn;
-      }
-      if (onUntriggerFn) {
-        config.onUntrigger = onUntriggerFn;
-      }
-      window.tippy(el, config); 
     }
-    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-    for (var i=0; i<noterefs.length; i++) {
-      const ref = noterefs[i];
-      tippyHover(ref, function() {
-        // use id or data attribute instead here
-        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-        try { href = new URL(href).hash; } catch {}
-        const id = href.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note) {
-          return note.innerHTML;
-        } else {
-          return "";
-        }
-      });
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
     }
-    const xrefs = window.document.querySelectorAll('a.quarto-xref');
-    const processXRef = (id, note) => {
-      // Strip column container classes
-      const stripColumnClz = (el) => {
-        el.classList.remove("page-full", "page-columns");
-        if (el.children) {
-          for (const child of el.children) {
-            stripColumnClz(child);
-          }
-        }
-      }
-      stripColumnClz(note)
-      if (id === null || id.startsWith('sec-')) {
-        // Special case sections, only their first couple elements
-        const container = document.createElement("div");
-        if (note.children && note.children.length > 2) {
-          container.appendChild(note.children[0].cloneNode(true));
-          for (let i = 1; i < note.children.length; i++) {
-            const child = note.children[i];
-            if (child.tagName === "P" && child.innerText === "") {
-              continue;
-            } else {
-              container.appendChild(child.cloneNode(true));
-              break;
-            }
-          }
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(container);
-          }
-          return container.innerHTML
-        } else {
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(note);
-          }
-          return note.innerHTML;
-        }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
       } else {
-        // Remove any anchor links if they are present
-        const anchorLink = note.querySelector('a.anchorjs-link');
-        if (anchorLink) {
-          anchorLink.remove();
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
         }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
         if (window.Quarto?.typesetMath) {
           window.Quarto.typesetMath(note);
         }
-        if (note.classList.contains("callout")) {
-          return note.outerHTML;
-        } else {
-          return note.innerHTML;
-        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
       }
     }
-    for (var i=0; i<xrefs.length; i++) {
-      const xref = xrefs[i];
-      tippyHover(xref, undefined, function(instance) {
-        instance.disable();
-        let url = xref.getAttribute('href');
-        let hash = undefined; 
-        if (url.startsWith('#')) {
-          hash = url;
-        } else {
-          try { hash = new URL(url).hash; } catch {}
-        }
-        if (hash) {
-          const id = hash.replace(/^#\/?/, "");
-          const note = window.document.getElementById(id);
-          if (note !== null) {
-            try {
-              const html = processXRef(id, note.cloneNode(true));
-              instance.setContent(html);
-            } finally {
-              instance.enable();
-              instance.show();
-            }
-          } else {
-            // See if we can fetch this
-            fetch(url.split('#')[0])
-            .then(res => res.text())
-            .then(html => {
-              const parser = new DOMParser();
-              const htmlDoc = parser.parseFromString(html, "text/html");
-              const note = htmlDoc.getElementById(id);
-              if (note !== null) {
-                const html = processXRef(id, note);
-                instance.setContent(html);
-              } 
-            }).finally(() => {
-              instance.enable();
-              instance.show();
-            });
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
           }
         } else {
-          // See if we can fetch a full url (with no hash to target)
-          // This is a special case and we should probably do some content thinning / targeting
-          fetch(url)
+          // See if we can fetch this
+          fetch(url.split('#')[0])
           .then(res => res.text())
           .then(html => {
             const parser = new DOMParser();
             const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.querySelector('main.content');
+            const note = htmlDoc.getElementById(id);
             if (note !== null) {
-              // This should only happen for chapter cross references
-              // (since there is no id in the URL)
-              // remove the first header
-              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-                note.children[0].remove();
-              }
-              const html = processXRef(null, note);
+              const html = processXRef(id, note);
               instance.setContent(html);
             } 
           }).finally(() => {
@@ -642,161 +879,185 @@ Horvitz, Daniel G, und Donovan J Thompson. 1952. <span>„A generalization of sa
             instance.show();
           });
         }
-      }, function(instance) {
-      });
-    }
-        let selectedAnnoteEl;
-        const selectorForAnnotation = ( cell, annotation) => {
-          let cellAttr = 'data-code-cell="' + cell + '"';
-          let lineAttr = 'data-code-annotation="' +  annotation + '"';
-          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-          return selector;
-        }
-        const selectCodeLines = (annoteEl) => {
-          const doc = window.document;
-          const targetCell = annoteEl.getAttribute("data-target-cell");
-          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-          const lineIds = lines.map((line) => {
-            return targetCell + "-" + line;
-          })
-          let top = null;
-          let height = null;
-          let parent = null;
-          if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
-            }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
-            }
-            selectedAnnoteEl = annoteEl;
-          }
-        };
-        const unselectCodeLines = () => {
-          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-          elementsIds.forEach((elId) => {
-            const div = window.document.getElementById(elId);
-            if (div) {
-              div.remove();
-            }
-          });
-          selectedAnnoteEl = undefined;
-        };
-          // Handle positioning of the toggle
-      window.addEventListener(
-        "resize",
-        throttle(() => {
-          elRect = undefined;
-          if (selectedAnnoteEl) {
-            selectCodeLines(selectedAnnoteEl);
-          }
-        }, 10)
-      );
-      function throttle(fn, ms) {
-      let throttle = false;
-      let timer;
-        return (...args) => {
-          if(!throttle) { // first call gets through
-              fn.apply(this, args);
-              throttle = true;
-          } else { // all the others get throttled
-              if(timer) clearTimeout(timer); // cancel #2
-              timer = setTimeout(() => {
-                fn.apply(this, args);
-                timer = throttle = false;
-              }, ms);
-          }
-        };
-      }
-        // Attach click handler to the DT
-        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-        for (const annoteDlNode of annoteDls) {
-          annoteDlNode.addEventListener('click', (event) => {
-            const clickedEl = event.target;
-            if (clickedEl !== selectedAnnoteEl) {
-              unselectCodeLines();
-              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-              if (activeEl) {
-                activeEl.classList.remove('code-annotation-active');
-              }
-              selectCodeLines(clickedEl);
-              clickedEl.classList.add('code-annotation-active');
-            } else {
-              // Unselect the line
-              unselectCodeLines();
-              clickedEl.classList.remove('code-annotation-active');
-            }
-          });
-        }
-    const findCites = (el) => {
-      const parentEl = el.parentElement;
-      if (parentEl) {
-        const cites = parentEl.dataset.cites;
-        if (cites) {
-          return {
-            el,
-            cites: cites.split(' ')
-          };
-        } else {
-          return findCites(el.parentElement)
-        }
       } else {
-        return undefined;
-      }
-    };
-    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-    for (var i=0; i<bibliorefs.length; i++) {
-      const ref = bibliorefs[i];
-      const citeInfo = findCites(ref);
-      if (citeInfo) {
-        tippyHover(citeInfo.el, function() {
-          var popup = window.document.createElement('div');
-          citeInfo.cites.forEach(function(cite) {
-            var citeDiv = window.document.createElement('div');
-            citeDiv.classList.add('hanging-indent');
-            citeDiv.classList.add('csl-entry');
-            var biblioDiv = window.document.getElementById('ref-' + cite);
-            if (biblioDiv) {
-              citeDiv.innerHTML = biblioDiv.innerHTML;
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
             }
-            popup.appendChild(citeDiv);
-          });
-          return popup.innerHTML;
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
         });
       }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
     }
-  });
-  </script>
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
       <a href="./intro.html" class="pagination-link" aria-label="Forstplanung">

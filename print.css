@@ -1,0 +1,18 @@
+@media print {
+  /* Hide all Shiny content */
+  iframe,
+  .shiny-frame,
+  .shiny-input-container,
+  .shiny-output-container,
+  .shiny-bound-output {
+    display: none !important;
+  }
+
+  /* Hide Quarto navigation */
+  #quarto-sidebar,
+  .navbar,
+  .page-navigation,
+  #quarto-toc {
+    display: none !important;
+  }
+}

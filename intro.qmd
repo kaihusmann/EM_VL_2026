@@ -1,27 +1,31 @@
 # Forstplanung
 
-Die Waldbewirtschaftung – sei es zur Holzgewinnung, zum Schutz der Artenvielfalt oder für andere Ziele – erfordert Entscheidungen, die sowohl auf unserem Wissen über die Welt als auch auf menschlichen Werten beruhen [@davis_2001].
+Die Waldbewirtschaftung – sei es zur Holzgewinnung, zum Schutz der Artenvielfalt oder für andere **Ziele** – erfordert Entscheidungen, die sowohl auf unserem **Wissen** über die Welt als auch auf **menschlichen Werten** beruhen [@davis_2001].
 
-## Definitionen
+- Die **Zielsetzung** (*Welche Variable beschreibt das Ziel?*) und das **Entscheidungssystem** (*Menge und Wirkung der Einfluss-Variablen auf das Ziel*) eines Planungssystems sind subjektiv. Sie folgen menschlichen Vorstellungen und **Normen**, basieren also auf (subjektivem) Fachwissen [@bitz2005vahlens, p. 6].
 
-- Die Zielsetzung (**welche Variable beschreibt das Ziel?**) und das Entscheidungsfeld (**welche Variablen wirken auf das Ziel?**) eines Planungssystems, sind subjektiv. Zielsetzungen folgen menschlichen Vorstellungen und Normen, sind also **normativ**. Die Erstellung des Planungssystems basiert auf (subjektivem) Fachwissen [@bitz2005vahlens, p. 6]. Sowohl bei den Ziel- als auch bei den Entscheidungsvariablen wird zwischen **Zustands**- und **Entwicklungsvariablen** unterschieden [@vongadow2005forsteinrichtung, p. 25-26, p. 119-120].
+- Innerhalb eines definierten Forstplanungssystems sollte die Quantifizierung der entscheidungsrelevanten Variablen jedoch objektiv (**unverzerrt**) und hinreichend präzise (**genau genug**) sein. Inventuren sind die Grundlage der Forstplanung [@vongadow2005forsteinrichtung, p. 25 - 26, p. 119-120]. Modelle können **unterstützen**, jedoch keine Handlungen vorgeben.
 
-- Innerhalb dieses Planungssystems sollte die Quantifizierung der entscheidungsrelevanten Variablen jedoch objektiv (**unverzerrt**) und hinreichend präzise (**genau genug**) sein. Inventuren sind die Grundlage der Forstplanung [@vongadow2005forsteinrichtung, p. 25 - 26]. Modelle können unterstützen, jedoch keinesfalls Handlungen vorgeben.
+## Leitfragen der heutigen Veranstaltung
 
-## Arbeitshypothese
+- *Was sind die **Anforderungen** an eine moderne Forstplanung?*
+- *Welche **Inventurverfahren** sind heute Bestandteil der Forstplanung?*
+- *Wie weit sind die Anforderungen von den heutigen Inventurverfahren bei der mittelfristigen Forstplanung **erfüllt?*** und
+- *Wo können moderne Methoden der Statistik und der künstlichen Intelligenz sinnvoll **ergänzen?***
 
-Winkelzählproben und feste Probekreise werden auch in 20 Jahren noch unverzichtbar für die Forstplanung sein.
+## Heutige Arbeitshypothese
+
+Heute sind Winkelzählproben und feste Probekreise wichtiger Bestandteil von forstlichen Inventurverfahren. Zur Quantifizierung entscheidungsrelevanter Variablen für die Forstplanung werden sie auch in 20 Jahren noch unverzichtbar sein.
 
 ::: {.callout-caution}
 ## Wie stehen Sie dazu?
-Bitte Wählen Sie aus, ob Sie der Hypothese jetzt, also *zu Beginn der Veranstaltung*, zustimmen. *Nach der Veranstaltung* lassen Sie bitte unbeantwortet. Wir kommen später darauf zurück.
+Bitte wählen Sie aus, ob Sie der Hypothese jetzt, also *zu Beginn der Veranstaltung*, zustimmen. *Nach der Veranstaltung* lassen Sie bitte unbeantwortet. Wir kommen später darauf zurück.
 :::
 
 <iframe src="https://kaihusmann.shinyapps.io/Hypothesen/" width="100%" height="600px" frameborder="0"></iframe>
 
 ## Anforderungen an eine moderne Forstplanung
 
-Planungssysteme sind in sich geschlossene **Systeme aus Ziel- und Entscheidungsvariablen**, die für eine fundierte (gerade noch) ausreichend sind (Verhältnismäßigkeitsgrundsatz oder auch Grundsatz der **Parsimonie**). Laut @kangas2008decision[p. 3-4] benötigen forstliche Planungssysteme aufgrund ihrer Komplexität und ihrer langfristigen Auswirkungen zwingend eine konsistente quantitative Basis, die sich abhängig von Ihrer räumlichen und zeitlichen Auflösung jedoch stark unterscheidet. Aufgrund steigender Risiken und Unsicherheiten in der Waldbewirtschaftung steigen die Anforderungen an die **Präzision** forstbetrieblich relevanter Variablen, wie Holzvorrat und Sortimentierung, um auch in **Kalamitätssituationen** möglichst geordnet und zeitnah Entscheiden zu können [@paul_forst_2019]. Forstbetriebe treffen Entscheidungen nicht ausschließlich aus betrieblichen, sondern auch aus gesellschaftlichen und naturschutzfachlichen Gesichtspunkten. Insbesondere öffentliche Forstbetriebe haben den Auftrag zwischen **Zielkonflikten** zu balancieren [@spellmann2010nachhaltige, p. 100 - 101, @vongadow2005forsteinrichtung, p. 17].
 
 <button onclick="nextFrame()">Antworten</button>
 <img id="anim" src="img/Anforderungen_Forstplanung/Folie1.PNG" width="380">
@@ -45,37 +49,53 @@ function nextFrame() {
 }
 </script>
 
+Laut @kangas2008decision[p. 3-4] erfordert die **forstliche Planung** aufgrund ihrer Komplexität und ihrer langfristigen Auswirkungen zwingend 
+
+- eine **konsistente quantitative Basis**. 
+
+Jedoch unterscheiden sich die Anforderungen an diese quantitative Basis sehr stark vom **räumlichen** und zeitlichen **Planungshorizont** des forstlichen Planungsproblems. Die Forstplanung 
+
+- wandelt sich jedoch auf allen planerischen Ebenen heute **schneller denn je**. 
+
+Einerseits sind die **Anforderungen** an die Forstplanung durch die immer größer werdenden Unsicherheiten und Risiken so hoch wie noch nie. Andererseits bieten **moderne Methoden** heute die Chance, diese Anforderungen auch zu erfüllen.
+
+- Die Kalamitäten der vergangenen Jahre haben den Wert **präziser** Vorratsschätzungen in Ausnahmesituationen nochmals eindrucksvoll verdeutlicht [@paul_forst_2019].
+- Forstbetriebe treffen Entscheidungen nicht ausschließlich aus betrieblichen, sondern auch aus gesellschaftlichen und naturschutzfachlichen Gesichtspunkten. Insbesondere öffentliche Forstbetriebe haben den Auftrag zwischen **Zielkonflikten** zu balancieren [@spellmann2010nachhaltige, p. 100 - 101; @vongadow2005forsteinrichtung, p. 17].
 
 ## Inventuren als Datengrundlage für die Forstplanung
 
-In Deutschland existieren forstliche Inventuren in unterschiedlichen räumlichen und zeitlichen Auflösungen, wobei nicht alle primär für planerische Zwecke im engeren forstbetrieblichen Sinne konzipiert sind, sondern zum Beispiel Zahlen für politische Entscheidungen liefern sollen, als Informationsquelle für die Holzwirtschaft oder für interessierte Bürgerinnen und Bürger dienen.
+Für die unterschiedlichen räumlichen und zeitlichen Auflösungen von forstlichen Planungsproblemen existieren in Deutschland primär drei forstliche Inventuren, die sich wiederum in ihrer räumlichen und zeitlichen Interpretierbarkeit unterscheiden.
 
 ::: {.callout-warning collapse="true"}
-## Welche Inventuren kennen Sie bereits und was sind deren eigentliche Ziele? An welche Akteurinnen und Akteure richten sich die Inventuren primär? Gesucht sind die drei in Bezug auf die Forstplanung relevantesten Inventuren.
+## Welche Inventuren kennen Sie bereits und was sind deren eigentliche Ziele? An welche Akteur\*innen richten sich die Inventuren primär? Und wie werden sie in der forstlichen Planung eingesetzt? Nennen und beschreiben Sie die drei relevantesten Inventuren für die Forstplanung.
 
 #### Bundeswaldinventur (BWI) {.unnumbered}
 
-Die BWI schätzt ca. 150 Zustandsvariablen und seit der ersten Wiederholungsaufnahme (2002) auch Entwicklungsvariablen im 10-jährigen Turnus über ganz Deutschland. Die BWI ist eine sehr breit angelegte Inventur, die sich an viele Akteurinnen und Akteure richtet.
+Die [BWI](https://www.bundeswaldinventur.de/) ist eine **deutschlandweite Stichprobeninventur** mit permanenten Stichprobenpunkten in einem systematischen Raster. Sie liefert ca. 150 Zustandsvariablen und seit der ersten Wiederholungsaufnahme (2002) auch Entwicklungsvariablen im 10-jährigen Turnus. Die BWI ist eine sehr breit angelegte Inventur, die sich an viele Akteurinnen und Akteure richtet. Sie ist **nicht unmittelbar für forstbetriebliche Entscheidungen** geeignet, da die räumliche Auflösung von (überwiegend) 4 x 4 km zu gering ist, um sie auf forstplanerisch relevanten Organisationseinheiten explizit auszuwerten. Implizit ist sie jedoch vielleicht die wichtigste Informationsquelle, da statistisch abgesicherte Informationen für alle Waldbilder und alle betrieblichen Ausgangslagen geliefert werden. Sie ist Informationsquelle für Entscheidungen auf politischer und höchster forstplanerischer Ebene und liefert darüber hinaus wertvolle Informationen für die gesamte Holz-Wertschöpfungskette.
+
+- Zentrale Inventurmethode ist die *Winkelzählprobe*.
 
 #### Betriebsinventur (BI) {.unnumbered}
-Auch Stichprobeninventur oder Kontrollstichprobe genannt. Sie richtet sich an die Leitung von Forstbetrieben und wird eher für die strategische Planung eingesetzt. Sie wird zunehmend auch für die Mittelfristige Forstplanung verwendet.
+
+Die BI (auch Stichprobeninventur oder Kontrollstichprobe genannt) ist eine in den öffentlichen Wäldern und zunehmend auch Privatwäldern durchgeführte **bestandesübergreifende** Stichprobeninventur mit (meistens) **permanentem** Stichprobennetz [@vongadow2005forsteinrichtung]. Seit 2017 ist sie zur Berechnung der steuerlichen Nutzungssätze zugelassen [@staupendahl2020neue]. Sie wird unmittelbar für die forstliche Planung eingesetzt. Mit ihr werden **multiple Variablen**, wie z. B. stehender Vorrat und Grundfläche, aber auch Wert der Bäume, Schälschäden und  Naturschutzmerkmale (Horstbaum, Höhlenbaum, Habitatbaum etc.) erfasst, sodass sie sich für die Planung und Kontrolle vielfältiger Ziele eignet.
+
+Im Landeswald Niedersachsens wird beispielsweise zurzeit die dritte Betriebsinventur durchgeführt und auch andere Bundesländer, wie Rheinland-Pfalz oder Thüringen, führen BIs durch.
+
+- Zentrale Inventurmethode sind *Probekreise*.
 
 #### Bestandesbegang (B) {.unnumbered}
 
-Der Bestandesbegang ist klassischerweise der Arbeitsschritt des Forsteinrichtenden, in dem sowohl die Datenerhebung auf der kleinsten Planungseinheit als auch die Nutzungsplanung der folgenden 10-Jahresperiode festgelegt wird.
+Der B (auch Waldbegang genannt) ist eine **Begehung** der kleinsten organisatorischen Behandlungseinheiten durch die\*den Forsteinrichter\*in, bei der die Waldeinteilung und die Erfüllung der Waldfunktionen im Rahmen der Forsteinrichtung gutachterlich überprüft werden und die Rahmenplanung der mittelfristigen Waldentwicklung entwickelt werden. Er enthält in der Regel auch Elemente der **Inventur**, um die Bestandesgrundfläche und Bestandesoberhöhe einzuschätzen [@vongadow2005forsteinrichtung, p. 75].
+
+- Zentrale Inventurmethode ist in vielen Bundesländern die *Winkelzählprobe*. Rein gutachterliche Einschätzungen sind ebenfalls zulässig.
 
 #### Des Weiteren gibt es {.unnumbered}
 
 in Deutschland u. a. noch die [Waldzustandserhebung](https://www.thuenen.de/de/fachinstitute/waldoekosysteme/projekte/bodenschutz-und-waldzustand/projekte-waldzustandserhebung/bundesweite-waldzustandserhebung), die [Bodenzustandserhebung](https://www.thuenen.de/de/bodenzustandserhebung) und die [Kohlenstoffinventur](https://www.bundeswaldinventur.de/kohlenstoffinventur-2027) sowie spezialisierte Inventuren, wie die Standortskartierung (siehe FPM 4),  Verbissinventuren, Vollzugsinventuren, Verjüngungsinventuren oder wissenschaftliche Inventuren.
 :::
 
-Auch wenn sich die Inventuren teils nicht primär an Forstbetriebe richten, können sie implizit, z. B. durch Broschüren, Artikel oder Ergebnisdatenbanken, und auch explizit durch Datenweitergabe für betriebliche Entscheidungen verwendet werden.
-
-
-::: {.callout-warning collapse="true"}
-# In welchen räumlichen und zeitlichen Auflösungen werden die drei relevantesten Inventuren üblicherweise in der Forstplanug eingesetzt?
-
-
+::: {.callout-caution}
+## In welchen räumlichen und zeitlichen Auflösungen werden die drei relevantesten Inventuren üblicherweise in der Forstplanug eingesetzt?
 
 ::: {style="margin-left: -50px;"}
 ```{r, echo=FALSE, warning=FALSE, message=FALSE}
@@ -105,7 +125,7 @@ p <- plot_ly() %>%
   ) %>%
   # BI rectangle
   add_polygons(
-    x = c(1.75, 3, 3, 1.75, 1.75),
+    x = c(1.75, 2.75, 2.75, 1.75, 1.75),
     y = c(1.5, 1.5, 2.5, 2.5, 1.5),
     fillcolor = "rgba(0, 186, 56, 0.4)",
     line = list(color = "rgb(0, 186, 56)", width = 2),
@@ -115,7 +135,7 @@ p <- plot_ly() %>%
     hoverinfo = "skip"
   ) %>%
   add_text(
-    x = 2.375, y = 2,
+    x = 2.25, y = 2,
     text = "<b>BI</b>",
     textfont = list(size = 19, color = "rgb(0, 186, 56)"),
     visible = FALSE,
@@ -204,7 +224,7 @@ p <- plot_ly() %>%
       # X-axis title (moved down)
       list(
         x = 2.0, y = 0.42, xref = "x", yref = "y",
-        text = "<b>Räumliche Auflösung</b>",
+        text = "<b>Räumlicher Planungshorizont</b>",
         showarrow = FALSE, font = list(size = 18)
       ),
       # X category labels (moved up slightly)
@@ -226,7 +246,7 @@ p <- plot_ly() %>%
       # Y-axis title (moved left)
       list(
         x = 0.42, y = 2.0, xref = "x", yref = "y",
-        text = "<b>Zeitliche Auflösung</b>",
+        text = "<b>Zeitlicher Planungshorizont</b>",
         showarrow = FALSE, font = list(size = 18), textangle = -90
       ),
       # Y category labels (moved right slightly)
@@ -258,40 +278,91 @@ p
 :::
 :::
 
+Während die BWI nur mittelbar in die mittelfristige Forstplanung eingeht, sehen wir, dass sich 
 
-## Inventurmethoden
+- **B** und **BI** bei betrieblichen Fragestellungen in mittlerer zeitlicher Auflösung **überlappen**. 
 
-In seinem Lehrbuch stellt @vongadow2005forsteinrichtung[17, 26] fest, dass die Forstplanung sich auf Veränderungen einstellen muss, da der Informationsbedarf steigt und über rein forstbetriebliche Fragestellungen hinausgeht. Dabei gilt das Prinzip der *Multiquellennutzung*, welches besagt, dass aus Gründen der Kostenersparnis bereits vorhandene Daten bei der Inventurplanung berücksichtigt werden sollen.
+In dieser praktisch sehr relevanten forstplanerischen Ebene stehen demnach in größeren Betrieben häufig zwei Verfahren zur Verfügung.
+
+## Synergien der Inventurverfahren
+
+In seinem Lehrbuch stellt @vongadow2005forsteinrichtung[p. 17, 26] fest, dass die Forstplanung sich auf **Veränderungen** einstellen muss, 
+
+- da der **Informationsbedarf steigt** und über rein forstbetriebliche Fragestellungen hinausgeht. 
+- Aus seiner Sicht bietet die damals erstmalig durchgeführte BI das Potenzial für eine **Multiquellennutzung**. 
+
+*Aus Gründen der Kostenersparnis und steigenden Planungs-Anforderungen sollten überlappende Daten verknüpft werden.*
 
 ::: {.callout-tip collapse="true"}
 ## Leseempfehlung @vongadow2005forsteinrichtung
 
 Das Lehrbuch der Vorlesung „Forsteinrichtung” ist einerseits aus historischer Sicht interessant, da es das Zusammenspiel der unterschiedlichen Inventuren für unterschiedliche Ebenen der Forstplanung zu der Zeit ausführlich beschreibt. Es leitet verständlich her, welche Inventurverfahren für betriebsinterne und -externe Variablen sinnvoll sind und wo zu der Zeit und in der Zukunft Synergiepotenziale dieser teils neuen Inventuren liegen könnten.
 
-Andererseits sind die Überlegungen des Buchs auch heute noch unmittelbar aktuell, da die Inventuren sowohl theoretisch (Statistik, methodischer Inventuraufbau usw.) als auch praktisch (Umsetzung, Messverfahren, usw.) sehr verständlich erläutert werden. Diese theoretischen und praktischen Kenntnisse bilden die Grundlage für moderne, integrierte Inventuren, wenn z.B. terrestrische Daten mit terrestrischen Daten einer weiteren Inventur oder anderen  Daten, wie Satellitendaten, Laserscanningdaten oder Befliegungsdaten verbunden werden sollen.
+Andererseits sind die Überlegungen des Buchs auch heute noch unmittelbar aktuell, da die Inventuren sowohl theoretisch (Statistik, methodischer Inventuraufbau u.s.w.) als auch praktisch (Umsetzung, Messverfahren usw.) sehr verständlich erläutert werden. Diese theoretischen und praktischen Kenntnisse bilden die Grundlage für moderne, integrierte Inventuren, wenn z.B. terrestrische Daten mit weiteren terrestrischen oder anderen Datenquellen, wie Satellitendaten oder Befliegungsdaten, verbunden werden sollen.
 :::
 
-Um die Frage zu beantworten, wie die Synergiepotenziale dieser beiden Inventurverfahren ausgeschöpft werden können, lohnt sich ein Blick auf die Praxis. Im Rahmen einer laufenden Masterarbeit @prinz_konzeptionelle_2026 haben etwa die Hälfte der 96 Forsteinrichtungs-Beauftragten aus den Landes- und größten Privatbetrieben  angegeben, dass Synergiepotenziale zwischen dem Bestandesbegang und der häufig parallel durchgeführten Betriebsinventur"eher nicht" oder "überhaupt nicht" der Meinung sind, dass die Synergiepotenziale ausgeschöpft werden.
+*Aber geschieht dies zurzeit auch?*
 
-![Umfrageergebnisse (n = 96) zu Synergiepotenzialen der aktuellen Inventurverfahren der öffentlichen Forstbetriebe und der größten Privatwaldbetriebe von @prinz_konzeptionelle_2026.](img/Umfrage_Synergiepotenziale/Folie2.PNG){#fig-synergiepot1}
+Um die Frage zu beantworten, wie die **Synergiepotenziale** dieser beiden Inventurverfahren ausgeschöpft werden können, lohnt sich ein Blick auf die Praxis. Im Rahmen einer laufenden Masterarbeit [@prinz_konzeptionelle_2026] haben etwa 
 
-Ca. 40 % der Expertinnen und Experten der Ansicht, dass die klassische Forsteinrichtung mit dem Bestandesbegang als Inventurverfahren die heutigen Ansprüche an ein Betriebswerk nicht erfüllt.
+- die Hälfte von **96 Forsteinrichtungs-Beauftragten**
 
-![Umfrageergebnisse (n = 96) zu Synergiepotenzialen der aktuellen Inventurverfahren der öffentlichen Forstbetriebe und der größten Privatwaldbetriebe von @prinz_konzeptionelle_2026.](img/Umfrage_Synergiepotenziale/Folie1.PNG){#fig-synergiepot2}
+aus den Landes- und größten Privatbetrieben angegeben, dass Synergiepotenziale zwischen dem Bestandesbegang und der Betriebsinventur
 
-Es scheint also, als
+- **eher nicht** oder **überhaupt nicht** 
 
-- seien würden die **Praxisanforderungen** an die Forstplanung von der Forsteinrichtung zu großen Teilen **nicht erfüllt** werden.
-- Gleichwohl werden vorhandene, hochqualitative Daten nicht vollständig in Wert gesetzt, da die **Synergiepotenziale** der relevantesten verfügbaren Inventurverfahren **Bestandesbegang** und **Stichprobeninventur** (tbd. Begriffe harmonisieren) nur selten ausgenutzt werden.
+ausgeschöpft werden.
 
-Moderne Methoden der **Statistik** (Data Science) sowie Methoden der **künstlichen Intelligenz** bieten große Potenziale das Datenportfolio weiter zu ergänzen, z. B. durch 
+![Umfrageergebnisse (n = 96) zu Synergiepotenzialen der aktuellen Inventurverfahren der öffentlichen Forstbetriebe und der größten Privatwaldbetriebe [@prinz_konzeptionelle_2026].](img/Umfrage_Synergiepotenziale/Folie2.PNG){#fig-synergiepot1}
 
-- **Fernerkundungs-** oder 
-- **Laserscanningdaten**.
+- **Ca. 40 %** der Expertinnen und Experten 
+
+sind der Ansicht, dass die klassische Forsteinrichtung mit dem Bestandesbegang als Inventurverfahren die heutigen 
+
+- Ansprüche an ein Betriebswerk **nicht erfüllt**.
+
+![Umfrageergebnisse (n = 96) zu Synergiepotenzialen der aktuellen Inventurverfahren der öffentlichen Forstbetriebe und der größten Privatwaldbetriebe [@prinz_konzeptionelle_2026].](img/Umfrage_Synergiepotenziale/Folie1.PNG){#fig-synergiepot2}
 
 
-*Aber woran liegt es, dass die Potenziale der vorhandenen Datenquelle nicht voll ausgeschöpft werden?*
 
-Es kann davon ausgegangen werden, dass **Digitalisierung** in der Forstplanung **kein großes Hemmnis** darstellt. Die Rechenkapazitäten und die Datenkompatibiltät sind für die Datenintegration für forstplanerische Fragestellungen ausreichend  @paul_forst_2019.
+::: {.callout-warning collapse="true"}
+## Zwischenfazit
 
-Der Blick auf die **Inventurstatistik** des Bestandesbegangs und der Stichprobeninventur offenbart Kompatibilitäten für Synergiepotenziale und Schwierigkeiten.
+- Winkelzählproben und Probekreise sind zentrale Inventurmethoden aller für die mittelfristige Forstplanung relevanten Inventuren.
+
+*Wie weit sind die Anforderungen von den heutigen Inventurverfahren bei der mittelfristigen Forstplanung **erfüllt?***
+
+Viele Praktiker\*innen sind also der Ansicht,
+
+- dass die **Praxisanforderungen** an die Forstplanung von der Forsteinrichtung zu großen Teilen **nicht erfüllt** seien.
+- Gleichzeitig werden vorhandene, hochqualitative Daten nicht vollständig in Wert gesetzt, da die **Synergiepotenziale** der relevantesten verfügbaren Inventurverfahren **B** und **BI** nur selten ausgenutzt werden.
+:::
+
+### *Wo liegen aktuell die größten Hemmnisse und Potenziale für die Integration vorhandener Datenquellen?*
+
+Es kann davon ausgegangen werden, dass 
+
+- **Digitalisierung**,
+- **Rechenkapazitäten** und
+- praktische **Datenkompatibilität**
+- **keine** großen Hemmnisse 
+
+mehr darstellen [@paul_forst_2019].
+
+Ein Hemmnis könnte die 
+
+- **theoretische Kompatibilität**
+
+der Inventuren sein. Hier lohnt sich ein tieferer Blick in die Inventurstatistik der relevanten Inventurverfahren, um 
+
+- *Synergiepotenziele* zwischen den Inventuren aufzudecken und um die Anschlussfähigkeit
+
+an moderne Methoden
+
+- der **Statistik** [@husmann2017development] und 
+- der **künstlichen Intelligenz** [@purfurst_kunstliche_2026] zu verdeutlichen. Hier könnten weitere Synergiepotenziale liegen. Die Datenportfolios könnten mit diesen Methoden mit z. B. 
+
+- **Fernerkundungs-** oder
+- **Satellitendaten**
+
+zusätzlich erweitert werden.
